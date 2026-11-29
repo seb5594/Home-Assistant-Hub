@@ -20,8 +20,7 @@
   <a href="#get-started">Get started</a> · <a href="#apps">Apps</a> · <a href="#integrations">Integrations</a> · <a href="#dashboards">Dashboards</a> · <a href="#how-this-works">How this works</a>
 </p>
 
-Apps for the Supervisor, custom integrations and dashboard cards for HACS, from one pipeline. This page
-is generated from the catalogs and always shows the versions they currently pin.
+🏠 Welcome to my Home Assistant projects! From Supervisor apps to custom integrations and dashboard cards, everything here comes together through a shared pipeline. This page is generated from the catalogs and shows the versions they currently pin.
 
 ## Get started
 
@@ -83,7 +82,7 @@ options and documentation are in each app's repository.
 |  | **[Rockstar & Leonida Companion](https://github.com/seb5594/hass-gta6-integration)**<br>Track your GTA VI progress and turn game activity into Home Assistant automations. Rockstar &amp; Leonida Companion is a community integration that can run with… | [![version](https://img.shields.io/static/v1?label=version&message=0.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-gta6-integration/releases) | ≥ 2026.11.0 | [![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-gta6-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-gta6-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-gta6-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-gta6-integration/releases) | [Install](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-gta6-integration&category=integration) |
 | <img src="https://raw.githubusercontent.com/seb5594/hass-vacuum_mapguard-integration/7da509aa57121a11e7cc5a6db514f545c940eb6a/custom_components/vacuum_mapguard/brand/icon@2x.png" height="64" alt=""> | **[Vacuum MapGuard](https://github.com/seb5594/hass-vacuum_mapguard-integration)**<br>Makes `vacuum.start` clean your rooms one by one instead of running the vendor's "full clean", so your saved floor plan stays untouched. | [![version](https://img.shields.io/static/v1?label=version&message=1.1.4&color=1877A5&style=flat)](https://github.com/seb5594/hass-vacuum_mapguard-integration/releases) | ≥ 2026.3.0 | [![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-vacuum_mapguard-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-vacuum_mapguard-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-vacuum_mapguard-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-vacuum_mapguard-integration/releases) | [Install](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-vacuum_mapguard-integration&category=integration) |
 
-**Total downloads:** 3,948 across 16 integrations.
+**Total downloads:** 3,984 across 16 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
@@ -105,11 +104,11 @@ Each app or integration lives in its own repository and ships through one shared
 version of every public project; dashboards are read straight from their repositories until they get
 a catalog of their own. This hub renders the overview every hour and whenever a catalog changes.
 
-## Say thanks
+## Say thanks ☕
 
-All my projects are built in my spare time, just for the fun of it. Still, they take a lot of time and care, and many of the smart home gadgets I buy end up here because I want to make them cloud-free and smart-home ready. Every bit of support means a lot to me.
+I spend a lot of my free time building these projects because I genuinely enjoy turning new Home Assistant ideas into something useful and sharing them with the community. Many of the smart home gadgets I buy end up here sooner or later – preferably local and cloud-free! As much as I enjoy it, there is still a lot of time and work behind each project.
 
-If my work helped you or turned out to be useful, show your appreciation with a hot drink for my next sleepless night.
+If you like one of my projects or it makes your everyday life a little easier, a GitHub star ⭐, feedback or a hot drink for my next sleepless night would mean a lot to me. Every bit of support keeps me motivated to bring more ideas to life!
 
 [![PayPal](https://img.shields.io/static/v1?label=Support&message=PayPal&color=0070BA&logo=paypal&logoColor=white&style=for-the-badge)](https://paypal.me/seb5594) [![Buy me a beer](https://raw.githubusercontent.com/seb5594/Home-Assistant-Apps/473dc258f963096745aac327df54950eb9b59066/.github/assets/support-beer.svg)](https://buymeacoffee.com/seb5594)
 
