@@ -41,7 +41,7 @@ Starting point for a new Home Assistant app.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/78bd0b96a88fb13acc47c39d6367873b3d7cc665/assist_ai_router/icon.png" height="64" alt=""> **[Assist AI Router](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/053f3ba56774a723333543a37220cfa99c99829b/assist_ai_router/icon.png" height="64" alt=""> **[Assist AI Router](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App)**
 
 Multi-provider AI gateway for Home Assistant Assist, powered by LiteLLM.
 
@@ -97,7 +97,7 @@ Runs the Actions workflows of your Gitea inside an isolated app, without access 
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Mail-Forwarder-App/3ee630bfe2250e0ce5944b080c65d01de8bbedf2/mail_forwarder/icon.png" height="64" alt=""> **[Mail Forwarder](https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Mail-Forwarder-App/c9afea31da45b447b53d2537b1dc5433952be379/mail_forwarder/icon.png" height="64" alt=""> **[Mail Forwarder](https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App)**
 
 Receives mail for your own domains and forwards it to your Gmail, Outlook or WEB.DE inbox.
 
