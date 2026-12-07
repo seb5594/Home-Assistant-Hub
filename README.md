@@ -129,11 +129,11 @@ Turns the PlayStation (VR) Camera into a far-field voice microphone for Assist, 
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/df379d766637630ec1e7d668ab8f7c8c65c49cf1/pocket-id/icon.png" height="64" alt=""> **[Pocket ID (Experimental v3)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/35b503dc3244b5006f01c2c8eba1955aa9cd986a/pocket-id/icon.png" height="64" alt=""> **[Pocket ID (Experimental v3)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App)**
 
 Experimental Pocket ID development build with rootless execution, complete upstream environment configuration, and a non-destructive Supervisor backup importer for the legacy v2 add-on.
 
-[![version](https://img.shields.io/static/v1?label=version&message=3.0.0-dev.20261207.5&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=81&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=3.0.0-dev.20261207.5&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=82&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml)
 
 ---
 
@@ -191,7 +191,7 @@ Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant ap
 
 [![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=10&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
 
-**Total image pulls:** 930 across 20 apps.
+**Total image pulls:** 931 across 20 apps.
 
 Apps are built for the architectures listed and run in the Home Assistant Supervisor. Details,
 options and documentation are in each app's repository.
@@ -200,11 +200,11 @@ options and documentation are in each app's repository.
 
 🧩 Each integration installs on its own through HACS or the Marketplace, no catalog needed.
 
-### <img src="https://raw.githubusercontent.com/seb5594/hass-action_eu_discounter-integration/186d46ecf4ea9d5b12050c527db92d196269da2e/custom_components/action_eu_discounter/brand/icon@2x.png" height="64" alt=""> **[Action.com (European Non-Food-Discounter)](https://github.com/seb5594/hass-action_eu_discounter-integration)**
+### <img src="https://raw.githubusercontent.com/seb5594/hass-action_eu_discounter-integration/c5a772b4db6e7ee89f71bf78cc99fd2beeceebf5/custom_components/action_eu_discounter/brand/icon@2x.png" height="64" alt=""> **[Action.com (European Non-Food-Discounter)](https://github.com/seb5594/hass-action_eu_discounter-integration)**
 
 Action.com (European Non-Food-Discounter)
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.12.07.9&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases) · Home Assistant ≥ 2023.12.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-action_eu_discounter-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-action_eu_discounter-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.07.10&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases) · Home Assistant ≥ 2023.12.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-action_eu_discounter-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-action_eu_discounter-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases)
 
 ---
 
