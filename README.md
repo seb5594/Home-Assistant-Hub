@@ -10,7 +10,7 @@
   <a href="https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fseb5594%2FHome-Assistant-Apps"><img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=Add%20app%20repository&amp;color=18BCF2&amp;logo=homeassistant&amp;logoColor=white&amp;style=for-the-badge" alt="Home Assistant" height="28"></a>
   <a href="https://github.com/seb5594/Home-Assistant-Integrations"><img src="https://img.shields.io/static/v1?label=HACS&amp;message=browse%20integrations&amp;color=1877A5&amp;style=for-the-badge" alt="HACS" height="28"></a><br>
   <a href="https://github.com/seb5594/Home-Assistant-Apps"><img src="https://img.shields.io/static/v1?label=apps&amp;message=20&amp;color=157F71&amp;style=for-the-badge" alt="apps" height="28"></a>
-  <a href="https://github.com/seb5594/Home-Assistant-Integrations"><img src="https://img.shields.io/static/v1?label=integrations&amp;message=20&amp;color=157F71&amp;style=for-the-badge" alt="integrations" height="28"></a>
+  <a href="https://github.com/seb5594/Home-Assistant-Integrations"><img src="https://img.shields.io/static/v1?label=integrations&amp;message=19&amp;color=157F71&amp;style=for-the-badge" alt="integrations" height="28"></a>
   <img src="https://img.shields.io/static/v1?label=dashboards&amp;message=0&amp;color=157F71&amp;style=for-the-badge" alt="dashboards" height="28"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Hub/actions/workflows/update.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Hub/update.yml?branch=main&amp;label=hub%20sync&amp;style=flat" alt="hub sync" height="20"></a>
   <a href="https://github.com/seb5594/Home-Assistant-Hub/commits/main"><img src="https://img.shields.io/github/last-commit/seb5594/Home-Assistant-Hub?label=synced&amp;style=flat" alt="synced" height="20"></a>
@@ -57,7 +57,7 @@ Caddy web server that builds itself with the plugins you name.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Cryptgeon-App/0eaa9276d8396f9289be54396c62191b15569efa/cryptgeon/icon.png" height="64" alt=""> **[Cryptgeon](https://github.com/seb5594/Home-Assistant-Cryptgeon-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Cryptgeon-App/b7a051d2a8dfef36069d3ef54d8096d8cd280afc/cryptgeon/icon.png" height="64" alt=""> **[Cryptgeon](https://github.com/seb5594/Home-Assistant-Cryptgeon-App)**
 
 Ephemeral, client-side encrypted notes and file sharing from Home Assistant.
 
@@ -129,11 +129,11 @@ Turns the PlayStation (VR) Camera into a far-field voice microphone for Assist, 
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/61af253f80a1638eb60c4be15d5937617e5cb0ce/pocket-id/icon.png" height="64" alt=""> **[Pocket ID (Experimental v3)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/0db12bfd15a3285b2e30b5c254f8101adef753ed/pocket-id/icon.png" height="64" alt=""> **[Pocket ID (Experimental v3)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App)**
 
 Experimental Pocket ID development build with rootless execution, complete upstream environment configuration, and a non-destructive Supervisor backup importer for the legacy v2 add-on.
 
-[![version](https://img.shields.io/static/v1?label=version&message=3.0.0-dev.20261208&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=96&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=3.0.0-dev.20261208.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=115&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml)
 
 ---
 
@@ -191,7 +191,7 @@ Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant ap
 
 [![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=10&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
 
-**Total image pulls:** 955 across 20 apps.
+**Total image pulls:** 974 across 20 apps.
 
 Apps are built for the architectures listed and run in the Home Assistant Supervisor. Details,
 options and documentation are in each app's repository.
@@ -200,11 +200,11 @@ options and documentation are in each app's repository.
 
 🧩 Each integration installs on its own through HACS or the Marketplace, no catalog needed.
 
-### <img src="https://raw.githubusercontent.com/seb5594/hass-action_eu_discounter-integration/186d46ecf4ea9d5b12050c527db92d196269da2e/custom_components/action_eu_discounter/brand/icon@2x.png" height="64" alt=""> **[Action.com (European Non-Food-Discounter)](https://github.com/seb5594/hass-action_eu_discounter-integration)**
+### <img src="https://raw.githubusercontent.com/seb5594/hass-action_eu_discounter-integration/b3eb19cfa9b97a5b4594b88231254c7425b0c595/custom_components/action_eu_discounter/brand/icon@2x.png" height="64" alt=""> **[Action.com (European Non-Food-Discounter)](https://github.com/seb5594/hass-action_eu_discounter-integration)**
 
 Action.com (European Non-Food-Discounter)
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.12.07.9&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases) · Home Assistant ≥ 2023.12.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-action_eu_discounter-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-action_eu_discounter-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.07.12&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases) · Home Assistant ≥ 2023.12.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-action_eu_discounter-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-action_eu_discounter-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases)
 
 ---
 
@@ -304,14 +304,6 @@ Ninebot E-Scooters
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/hass-notification_engine_builder-integration/0fd6badeff9a1cfc58d60607c3096caf8ada7cdc/custom_components/notification_engine_builder/brand/icon@2x.png" height="64" alt=""> **[Notification Engine Builder](https://github.com/seb5594/hass-notification_engine_builder-integration)**
-
-Notification Engine Builder
-
-[![version](https://img.shields.io/static/v1?label=version&message=2026.12.08&color=1877A5&style=flat)](https://github.com/seb5594/hass-notification_engine_builder-integration/releases) · Home Assistant ≥ 2025.1.4 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-notification_engine_builder-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-notification_engine_builder-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-notification_engine_builder-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-notification_engine_builder-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-notification_engine_builder-integration/releases)
-
----
-
 ### <img src="https://raw.githubusercontent.com/seb5594/hass-perdis_roster-integration/20312daaa9767e21beaf857619bcae42ce39d770/custom_components/perdis_roster/brand/icon@2x.png" height="64" alt=""> **[PERDIS Duty Roster](https://github.com/seb5594/hass-perdis_roster-integration)**
 
 I wanted my duty roster in Home Assistant: when I have to get up, when the shift starts, how long the rest will be – without opening the portal all the time.…
@@ -358,7 +350,7 @@ YubiKey OTP MFA Authentication
 
 [![version](https://img.shields.io/static/v1?label=version&message=1.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases) · Home Assistant ≥ 2021.11.5 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-yubikey_totp_mfa_auth-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-yubikey_totp_mfa_auth-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases)
 
-**Total downloads:** 8,186 across 20 integrations.
+**Total downloads:** 8,177 across 19 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
