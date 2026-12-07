@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fseb5594%2FHome-Assistant-Apps"><img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=Add%20app%20repository&amp;color=18BCF2&amp;logo=homeassistant&amp;logoColor=white&amp;style=for-the-badge" alt="Home Assistant" height="28"></a>
   <a href="https://github.com/seb5594/Home-Assistant-Integrations"><img src="https://img.shields.io/static/v1?label=HACS&amp;message=browse%20integrations&amp;color=1877A5&amp;style=for-the-badge" alt="HACS" height="28"></a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Apps"><img src="https://img.shields.io/static/v1?label=apps&amp;message=18&amp;color=157F71&amp;style=for-the-badge" alt="apps" height="28"></a>
+  <a href="https://github.com/seb5594/Home-Assistant-Apps"><img src="https://img.shields.io/static/v1?label=apps&amp;message=19&amp;color=157F71&amp;style=for-the-badge" alt="apps" height="28"></a>
   <a href="https://github.com/seb5594/Home-Assistant-Integrations"><img src="https://img.shields.io/static/v1?label=integrations&amp;message=19&amp;color=157F71&amp;style=for-the-badge" alt="integrations" height="28"></a>
   <img src="https://img.shields.io/static/v1?label=dashboards&amp;message=0&amp;color=157F71&amp;style=for-the-badge" alt="dashboards" height="28"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Hub/actions/workflows/update.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Hub/update.yml?branch=main&amp;label=hub%20sync&amp;style=flat" alt="hub sync" height="20"></a>
@@ -121,11 +121,19 @@ Turns the PlayStation (VR) Camera into a far-field voice microphone for Assist, 
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/f7fda67f6e17e919a3e8d18c23f62e93d3d9ed42/privatebin/icon.png" height="64" alt=""> **[PrivateBin](https://github.com/seb5594/Home-Assistant-PrivateBin-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/bf6eb58d30e50755873799da6e92ea60b9b0f242/pocket-id/icon.png" height="64" alt=""> **[Pocket ID (v3 / Next)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App)**
+
+Passkey-first OpenID Connect (OIDC) & OAuth 2.0 Identity Provider (v3 Next). Supports rootless PUID/PGID execution, seamless migration from v2 add-ons, and full declarative configuration.
+
+[![version](https://img.shields.io/static/v1?label=version&message=3-beta_20261207&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>
+
+---
+
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/c2d7a4728994ff0a8cf7e18223b6c79fbf40d31f/privatebin/icon.png" height="64" alt=""> **[PrivateBin](https://github.com/seb5594/Home-Assistant-PrivateBin-App)**
 
 Encrypted, self-hosted paste sharing with Home Assistant Ingress
 
-[![version](https://img.shields.io/static/v1?label=version&message=2.1.1-3&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=70&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-PrivateBin-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-PrivateBin-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=2.1.1-4&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=80&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-PrivateBin-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-PrivateBin-App/actions/workflows/ci.yml)
 
 ---
 
@@ -175,7 +183,7 @@ Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant ap
 
 [![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=10&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
 
-**Total image pulls:** 771 across 18 apps.
+**Total image pulls:** 781 across 19 apps.
 
 Apps are built for the architectures listed and run in the Home Assistant Supervisor. Details,
 options and documentation are in each app's repository.
