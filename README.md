@@ -73,7 +73,7 @@ Exports your Home Assistant configuration to one or more git repositories (GitHu
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/f7dbd40660e8d62fff43729cf7bc91da7867352c/gitea_mcp_server/icon.png" height="64" alt=""> **[Gitea MCP-Server](https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/ecde2922c0a5abc604a7182f4b5d31fac538d91f/gitea_mcp_server/icon.png" height="64" alt=""> **[Gitea MCP-Server](https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App)**
 
 Connects MCP clients to your Gitea repositories, issues and pull requests.
 
@@ -81,7 +81,7 @@ Connects MCP clients to your Gitea repositories, issues and pull requests.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/a90408a483eebb68a098551f879e58342e17a23f/gitea_mirror/icon.png" height="64" alt=""> **[Gitea Mirror](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/be900733ad9e476160601041dcb2e76ebad502d9/gitea_mirror/icon.png" height="64" alt=""> **[Gitea Mirror](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App)**
 
 Mirrors your GitHub, GitLab or Gitea repositories to your own Gitea and keeps them up to date, with the original web interface inside Home Assistant.
 
@@ -89,7 +89,7 @@ Mirrors your GitHub, GitLab or Gitea repositories to your own Gitea and keeps th
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Runner-App/a149c2fc9b25ade677377f51b4e16a67401e4af6/gitea_runner/icon.png" height="64" alt=""> **[Gitea Runner](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Runner-App/b5dd8c556d781db5601a97073615724cfd5827ad/gitea_runner/icon.png" height="64" alt=""> **[Gitea Runner](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App)**
 
 Runs the Actions workflows of your Gitea inside an isolated app, without access to your Home Assistant host.
 
@@ -129,7 +129,7 @@ Passkey-first OpenID Connect (OIDC) & OAuth 2.0 Identity Provider (v3 Next). Sup
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/c2d7a4728994ff0a8cf7e18223b6c79fbf40d31f/privatebin/icon.png" height="64" alt=""> **[PrivateBin](https://github.com/seb5594/Home-Assistant-PrivateBin-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/438de52a645cd8e744729a0871b875a10c715050/privatebin/icon.png" height="64" alt=""> **[PrivateBin](https://github.com/seb5594/Home-Assistant-PrivateBin-App)**
 
 Encrypted, self-hosted paste sharing with Home Assistant Ingress
 
@@ -342,7 +342,7 @@ YubiKey OTP MFA Authentication
 
 [![version](https://img.shields.io/static/v1?label=version&message=1.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases) · Home Assistant ≥ 2021.11.5 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-yubikey_totp_mfa_auth-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-yubikey_totp_mfa_auth-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases)
 
-**Total downloads:** 7,294 across 19 integrations.
+**Total downloads:** 7,352 across 19 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
