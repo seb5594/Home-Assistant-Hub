@@ -9,8 +9,8 @@
 <p align="center">
   <a href="https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fseb5594%2FHome-Assistant-Apps"><img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=Add%20app%20repository&amp;color=18BCF2&amp;logo=homeassistant&amp;logoColor=white&amp;style=for-the-badge" alt="Home Assistant" height="28"></a>
   <a href="https://github.com/seb5594/Home-Assistant-Integrations"><img src="https://img.shields.io/static/v1?label=HACS&amp;message=browse%20integrations&amp;color=1877A5&amp;style=for-the-badge" alt="HACS" height="28"></a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Apps"><img src="https://img.shields.io/static/v1?label=apps&amp;message=19&amp;color=157F71&amp;style=for-the-badge" alt="apps" height="28"></a>
-  <a href="https://github.com/seb5594/Home-Assistant-Integrations"><img src="https://img.shields.io/static/v1?label=integrations&amp;message=20&amp;color=157F71&amp;style=for-the-badge" alt="integrations" height="28"></a>
+  <a href="https://github.com/seb5594/Home-Assistant-Apps"><img src="https://img.shields.io/static/v1?label=apps&amp;message=20&amp;color=157F71&amp;style=for-the-badge" alt="apps" height="28"></a>
+  <a href="https://github.com/seb5594/Home-Assistant-Integrations"><img src="https://img.shields.io/static/v1?label=integrations&amp;message=19&amp;color=157F71&amp;style=for-the-badge" alt="integrations" height="28"></a>
   <img src="https://img.shields.io/static/v1?label=dashboards&amp;message=0&amp;color=157F71&amp;style=for-the-badge" alt="dashboards" height="28"><br>
   <a href="https://github.com/seb5594/Home-Assistant-Hub/actions/workflows/update.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Hub/update.yml?branch=main&amp;label=hub%20sync&amp;style=flat" alt="hub sync" height="20"></a>
   <a href="https://github.com/seb5594/Home-Assistant-Hub/commits/main"><img src="https://img.shields.io/github/last-commit/seb5594/Home-Assistant-Hub?label=synced&amp;style=flat" alt="synced" height="20"></a>
@@ -33,7 +33,7 @@
 
 📦 Add the [app catalog](https://github.com/seb5594/Home-Assistant-Apps) once, then pick any of these in the app store.
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Addon-Rollback-Manager-App/630403275bcaa5af94eb20b311dfc240ccbaddc0/example-app/icon.png" height="64" alt=""> **[Example App](https://github.com/seb5594/Home-Assistant-Addon-Rollback-Manager-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Addon-Rollback-Manager-App/dd7d7bbfee08be8a02ea3bd983eb85566f9c980f/example-app/icon.png" height="64" alt=""> **[Example App](https://github.com/seb5594/Home-Assistant-Addon-Rollback-Manager-App)**
 
 Starting point for a new Home Assistant app.
 
@@ -41,7 +41,7 @@ Starting point for a new Home Assistant app.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/30adc43a68f70e9af1ac990c82d8b3ce6ad0d455/assist_ai_router/icon.png" height="64" alt=""> **[Assist AI Router](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/385b0671aaf90b205214bfd80b2bf17c65e95985/assist_ai_router/icon.png" height="64" alt=""> **[Assist AI Router](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App)**
 
 Multi-provider AI gateway for Home Assistant Assist, powered by LiteLLM.
 
@@ -49,7 +49,7 @@ Multi-provider AI gateway for Home Assistant Assist, powered by LiteLLM.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Caddy-Forge-App/1fb6ca98288510e2853f4446b6d77ab5e4a76746/caddy-forge/icon.png" height="64" alt=""> **[Caddy Forge](https://github.com/seb5594/Home-Assistant-Caddy-Forge-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Caddy-Forge-App/e175f3bec152e1288081bc6c1207ba1378ec4077/caddy-forge/icon.png" height="64" alt=""> **[Caddy Forge](https://github.com/seb5594/Home-Assistant-Caddy-Forge-App)**
 
 Caddy web server that builds itself with the plugins you name.
 
@@ -57,7 +57,15 @@ Caddy web server that builds itself with the plugins you name.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/3262edd82ded03956a833f243db50d476d94a0d6/docker-socket-proxy/icon.png" height="64" alt=""> **[Docker Socket Proxy](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Cryptgeon-App/cc37870b7a2b020c03d06c0fd21db535e32e873d/cryptgeon/icon.png" height="64" alt=""> **[Cryptgeon](https://github.com/seb5594/Home-Assistant-Cryptgeon-App)**
+
+Ephemeral, client-side encrypted notes and file sharing from Home Assistant.
+
+[![version](https://img.shields.io/static/v1?label=version&message=3.0.0-rc.4.2026.12.07&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Cryptgeon-App/releases) · Runs on: amd64 · aarch64<br>[![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Cryptgeon-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Cryptgeon-App/actions/workflows/ci.yml)
+
+---
+
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/10cd585edce1ca9580b4a20f3febf9d9d2a21de7/docker-socket-proxy/icon.png" height="64" alt=""> **[Docker Socket Proxy](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App)**
 
 Read-only Docker API over TCP for Monitor Docker and other dashboards.
 
@@ -65,15 +73,15 @@ Read-only Docker API over TCP for Monitor Docker and other dashboards.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Git-Exporter-Addon/ed9797ec01d8c04325ffc0937b60a7f8bd01291f/git-exporter/icon.png" height="64" alt=""> **[Home Assistant Git Exporter](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Git-Exporter-Addon/1bf1f86317e77b21cf5368dcc343c705669f2184/git-exporter/icon.png" height="64" alt=""> **[Home Assistant Git Exporter](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon)**
 
 Exports your Home Assistant configuration to one or more git repositories (GitHub, GitLab, Gitea and others), for private use or for the public, with a preview and a file browser.
 
-[![version](https://img.shields.io/static/v1?label=version&message=2.0.0-beta.3&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=93&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Git-Exporter-Addon/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/actions/workflows/ci.yml) [![stars](https://img.shields.io/github/stars/seb5594/Home-Assistant-Git-Exporter-Addon?label=stars&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/stargazers)
+[![version](https://img.shields.io/static/v1?label=version&message=2.0.0-beta.3&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=97&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Git-Exporter-Addon/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/actions/workflows/ci.yml) [![stars](https://img.shields.io/github/stars/seb5594/Home-Assistant-Git-Exporter-Addon?label=stars&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/stargazers)
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/ecde2922c0a5abc604a7182f4b5d31fac538d91f/gitea_mcp_server/icon.png" height="64" alt=""> **[Gitea MCP-Server](https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/0cdcea1693ed25df41e93212d8259f708b69caa9/gitea_mcp_server/icon.png" height="64" alt=""> **[Gitea MCP-Server](https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App)**
 
 Connects MCP clients to your Gitea repositories, issues and pull requests.
 
@@ -81,7 +89,7 @@ Connects MCP clients to your Gitea repositories, issues and pull requests.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/be900733ad9e476160601041dcb2e76ebad502d9/gitea_mirror/icon.png" height="64" alt=""> **[Gitea Mirror](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/16b9ae5abc84ff4609ecee0a607e23565efa7c43/gitea_mirror/icon.png" height="64" alt=""> **[Gitea Mirror](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App)**
 
 Mirrors your GitHub, GitLab or Gitea repositories to your own Gitea and keeps them up to date, with the original web interface inside Home Assistant.
 
@@ -89,7 +97,7 @@ Mirrors your GitHub, GitLab or Gitea repositories to your own Gitea and keeps th
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Runner-App/b5dd8c556d781db5601a97073615724cfd5827ad/gitea_runner/icon.png" height="64" alt=""> **[Gitea Runner](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Runner-App/e6f0de73c1618b0444772410fd6d0b0eb2824f3c/gitea_runner/icon.png" height="64" alt=""> **[Gitea Runner](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App)**
 
 Runs the Actions workflows of your Gitea inside an isolated app, without access to your Home Assistant host.
 
@@ -97,7 +105,7 @@ Runs the Actions workflows of your Gitea inside an isolated app, without access 
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Mail-Forwarder-App/c9afea31da45b447b53d2537b1dc5433952be379/mail_forwarder/icon.png" height="64" alt=""> **[Mail Forwarder](https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Mail-Forwarder-App/fb74a01011cc41af821cb8e263e0ff0dc0883f98/mail_forwarder/icon.png" height="64" alt=""> **[Mail Forwarder](https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App)**
 
 Receives mail for your own domains and forwards it to your Gmail, Outlook or WEB.DE inbox.
 
@@ -105,7 +113,7 @@ Receives mail for your own domains and forwards it to your Gmail, Outlook or WEB
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/2391e71b2c8d3772fe093e979e93b6b446d9c0b8/npmplus/icon.png" height="64" alt=""> **[NPMplus](https://github.com/seb5594/Home-Assistant-NPMplus-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/577b977f71fab6b4785ff2c8a08d64b91a56f477/npmplus/icon.png" height="64" alt=""> **[NPMplus](https://github.com/seb5594/Home-Assistant-NPMplus-App)**
 
 Nginx Proxy Manager fork with free TLS certificates, HTTP/3 and a modern admin UI. Reverse proxy for your smart home.
 
@@ -113,7 +121,7 @@ Nginx Proxy Manager fork with free TLS certificates, HTTP/3 and a modern admin U
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/d2f42371bc8bfdfc2ee0ae433605fe4e8a570a49/sony_playstation_vr_camera_loader/icon.png" height="64" alt=""> **[Sony PlayStation VR Camera Loader](https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/c9b8e197e90bc6c8dd3d0869bf31e220f6b5eb6a/sony_playstation_vr_camera_loader/icon.png" height="64" alt=""> **[Sony PlayStation VR Camera Loader](https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App)**
 
 Turns the PlayStation (VR) Camera into a far-field voice microphone for Assist, with an optional video preview.
 
@@ -121,11 +129,11 @@ Turns the PlayStation (VR) Camera into a far-field voice microphone for Assist, 
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/8f65bd7f7ce538c588e2bf35960a04f0cf986fc1/pocket-id/icon.png" height="64" alt=""> **[Pocket ID (Experimental v3)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/26f41b7250c2557887351ccaf813b550eb5f9025/pocket-id/icon.png" height="64" alt=""> **[Pocket ID (Experimental v3)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App)**
 
 Experimental Pocket ID development build with rootless execution, complete upstream environment configuration, and a non-destructive Supervisor backup importer for the legacy v2 add-on.
 
-[![version](https://img.shields.io/static/v1?label=version&message=3.0.0-dev.20261207.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>[![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=3.0.0-dev.20261207.2&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>[![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml)
 
 ---
 
@@ -137,7 +145,7 @@ Encrypted, self-hosted paste sharing with Home Assistant Ingress
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/7a493879e3260269140afbb452b5fba3b55ad3ff/renovate/icon.png" height="64" alt=""> **[Renovate](https://github.com/seb5594/Home-Assistant-Renovate-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/4201f0c586dc2446444b0624659f6927f13856e9/renovate/icon.png" height="64" alt=""> **[Renovate](https://github.com/seb5594/Home-Assistant-Renovate-App)**
 
 Keeps the dependencies of your GitHub, GitLab and Gitea repositories up to date, with a web interface inside Home Assistant.
 
@@ -145,7 +153,7 @@ Keeps the dependencies of your GitHub, GitLab and Gitea repositories up to date,
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Rsync-Local-Addon/383ae71498a35c759fcc257397cdd7ace30a03ae/rsync-local/icon.png" height="64" alt=""> **[Rsync Local](https://github.com/seb5594/Home-Assistant-Rsync-Local-Addon)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Rsync-Local-Addon/e69283b85730cb4bbfaaded6ca229f85873c16b3/rsync-local/icon.png" height="64" alt=""> **[Rsync Local](https://github.com/seb5594/Home-Assistant-Rsync-Local-Addon)**
 
 Keep an extra local copy of your Home Assistant files on an attached USB drive.
 
@@ -153,7 +161,7 @@ Keep an extra local copy of your Home Assistant files on an attached USB drive.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Tuya-Breaker-App/d3f41c439669bdf8f9f9437708a26ebe5fb32fc6/tuya_breaker/icon.png" height="64" alt=""> **[Tuya Breaker](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Tuya-Breaker-App/a678e4ad16f463172a3eaef3b78446298d02d57c/tuya_breaker/icon.png" height="64" alt=""> **[Tuya Breaker](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App)**
 
 One experimental Ingress workspace for UnTuyaOS3, Lightleak flash backups and Tuya-Cloudcutter, with an isolated Wi-Fi lease
 
@@ -161,7 +169,7 @@ One experimental Ingress workspace for UnTuyaOS3, Lightleak flash backups and Tu
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-UnTuyaOS3-App/867f62b2972a207bba33415972567a106a7fa42a/untuyaos3/icon.png" height="64" alt=""> **[UnTuyaOS3](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-UnTuyaOS3-App/9120ed9d9afe3102288db30ede395e6a08a03f1f/untuyaos3/icon.png" height="64" alt=""> **[UnTuyaOS3](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App)**
 
 Flash compatible Tuya devices with open firmware from Home Assistant (UnTuyaOS3), with live console and isolated Wi-Fi
 
@@ -169,7 +177,7 @@ Flash compatible Tuya devices with open firmware from Home Assistant (UnTuyaOS3)
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-WiFi-Drone-App/c79499cbc38e4c495e7ec0aec5f5073e50470aed/wifi_drone/icon.png" height="64" alt=""> **[WiFi Drone Connect](https://github.com/seb5594/Home-Assistant-WiFi-Drone-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-WiFi-Drone-App/fbcae2a60bfcdb9dbc7d4c57662efcd5365464db/wifi_drone/icon.png" height="64" alt=""> **[WiFi Drone Connect](https://github.com/seb5594/Home-Assistant-WiFi-Drone-App)**
 
 Local live video and snapshots from WiFi drone cameras.
 
@@ -177,13 +185,13 @@ Local live video and snapshots from WiFi drone cameras.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-WiFi-Helper-App/b9c08bf31916afd0a4c734c6636278f5a70d2a0f/wifi_helper/icon.png" height="64" alt=""> **[WiFi App Helper](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-WiFi-Helper-App/a9c9e4fc8761dab49c2fbcd0699e5a27f036664a/wifi_helper/icon.png" height="64" alt=""> **[WiFi App Helper](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App)**
 
 Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant app and restore it afterwards
 
 [![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=10&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
 
-**Total image pulls:** 841 across 19 apps.
+**Total image pulls:** 845 across 20 apps.
 
 Apps are built for the architectures listed and run in the Home Assistant Supervisor. Details,
 options and documentation are in each app's repository.
@@ -296,14 +304,6 @@ Ninebot E-Scooters
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/hass-notification_engine_builder-integration/c0844c4585028985eabbe5f70aec489aac2a9830/custom_components/notification_engine_builder/brand/icon@2x.png" height="64" alt=""> **[Notification Engine Builder](https://github.com/seb5594/hass-notification_engine_builder-integration)**
-
-Notification Engine Builder
-
-[![version](https://img.shields.io/static/v1?label=version&message=2026.12.07.1&color=1877A5&style=flat)](https://github.com/seb5594/hass-notification_engine_builder-integration/releases) · Home Assistant ≥ 2026.3.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-notification_engine_builder-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-notification_engine_builder-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-notification_engine_builder-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-notification_engine_builder-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-notification_engine_builder-integration/releases)
-
----
-
 ### <img src="https://raw.githubusercontent.com/seb5594/hass-perdis_roster-integration/20312daaa9767e21beaf857619bcae42ce39d770/custom_components/perdis_roster/brand/icon@2x.png" height="64" alt=""> **[PERDIS Duty Roster](https://github.com/seb5594/hass-perdis_roster-integration)**
 
 I wanted my duty roster in Home Assistant: when I have to get up, when the shift starts, how long the rest will be – without opening the portal all the time.…
@@ -350,7 +350,7 @@ YubiKey OTP MFA Authentication
 
 [![version](https://img.shields.io/static/v1?label=version&message=1.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases) · Home Assistant ≥ 2021.11.5 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-yubikey_totp_mfa_auth-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-yubikey_totp_mfa_auth-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases)
 
-**Total downloads:** 7,645 across 20 integrations.
+**Total downloads:** 7,658 across 19 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
