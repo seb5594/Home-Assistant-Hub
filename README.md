@@ -41,7 +41,7 @@ Starting point for a new Home Assistant app.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/385b0671aaf90b205214bfd80b2bf17c65e95985/assist_ai_router/icon.png" height="64" alt=""> **[Assist AI Router](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/ec2493c2f64a440c8204d150cbf966ae4d9e58ac/assist_ai_router/icon.png" height="64" alt=""> **[Assist AI Router](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App)**
 
 Multi-provider AI gateway for Home Assistant Assist, powered by LiteLLM.
 
@@ -49,7 +49,7 @@ Multi-provider AI gateway for Home Assistant Assist, powered by LiteLLM.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Caddy-Forge-App/e175f3bec152e1288081bc6c1207ba1378ec4077/caddy-forge/icon.png" height="64" alt=""> **[Caddy Forge](https://github.com/seb5594/Home-Assistant-Caddy-Forge-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Caddy-Forge-App/76352f01a7ed19ed30d6d09465df882b1c83f040/caddy-forge/icon.png" height="64" alt=""> **[Caddy Forge](https://github.com/seb5594/Home-Assistant-Caddy-Forge-App)**
 
 Caddy web server that builds itself with the plugins you name.
 
