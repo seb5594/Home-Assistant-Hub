@@ -65,7 +65,7 @@ Ephemeral, client-side encrypted notes and file sharing from Home Assistant.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/10cd585edce1ca9580b4a20f3febf9d9d2a21de7/docker-socket-proxy/icon.png" height="64" alt=""> **[Docker Socket Proxy](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/5f130c48e60fa64f5acf79b02275c8d766e8c577/docker-socket-proxy/icon.png" height="64" alt=""> **[Docker Socket Proxy](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App)**
 
 Read-only Docker API over TCP for Monitor Docker and other dashboards.
 
@@ -73,7 +73,7 @@ Read-only Docker API over TCP for Monitor Docker and other dashboards.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Git-Exporter-Addon/1bf1f86317e77b21cf5368dcc343c705669f2184/git-exporter/icon.png" height="64" alt=""> **[Home Assistant Git Exporter](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Git-Exporter-Addon/43b148d96c95d6d85fe697ecba9fe32a4b48f0f3/git-exporter/icon.png" height="64" alt=""> **[Home Assistant Git Exporter](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon)**
 
 Exports your Home Assistant configuration to one or more git repositories (GitHub, GitLab, Gitea and others), for private use or for the public, with a preview and a file browser.
 
@@ -89,7 +89,7 @@ Connects MCP clients to your Gitea repositories, issues and pull requests.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/16b9ae5abc84ff4609ecee0a607e23565efa7c43/gitea_mirror/icon.png" height="64" alt=""> **[Gitea Mirror](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/7a28e478376eb803514a37be56151172e74073f4/gitea_mirror/icon.png" height="64" alt=""> **[Gitea Mirror](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App)**
 
 Mirrors your GitHub, GitLab or Gitea repositories to your own Gitea and keeps them up to date, with the original web interface inside Home Assistant.
 
@@ -113,7 +113,7 @@ Receives mail for your own domains and forwards it to your Gmail, Outlook or WEB
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/577b977f71fab6b4785ff2c8a08d64b91a56f477/npmplus/icon.png" height="64" alt=""> **[NPMplus](https://github.com/seb5594/Home-Assistant-NPMplus-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/83040a9589f96be8db3ae38ab7781a1f24dee873/npmplus/icon.png" height="64" alt=""> **[NPMplus](https://github.com/seb5594/Home-Assistant-NPMplus-App)**
 
 Nginx Proxy Manager fork with free TLS certificates, HTTP/3 and a modern admin UI. Reverse proxy for your smart home.
 
@@ -121,7 +121,7 @@ Nginx Proxy Manager fork with free TLS certificates, HTTP/3 and a modern admin U
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/c9b8e197e90bc6c8dd3d0869bf31e220f6b5eb6a/sony_playstation_vr_camera_loader/icon.png" height="64" alt=""> **[Sony PlayStation VR Camera Loader](https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/64a5c884bbc0fba9cc4c40dbab2bbff58a7e26ab/sony_playstation_vr_camera_loader/icon.png" height="64" alt=""> **[Sony PlayStation VR Camera Loader](https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App)**
 
 Turns the PlayStation (VR) Camera into a far-field voice microphone for Assist, with an optional video preview.
 
@@ -153,7 +153,7 @@ Keeps the dependencies of your GitHub, GitLab and Gitea repositories up to date,
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Rsync-Local-Addon/e69283b85730cb4bbfaaded6ca229f85873c16b3/rsync-local/icon.png" height="64" alt=""> **[Rsync Local](https://github.com/seb5594/Home-Assistant-Rsync-Local-Addon)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Rsync-Local-Addon/35db64e796e64e39b8c0473992c9bc0bc4657baa/rsync-local/icon.png" height="64" alt=""> **[Rsync Local](https://github.com/seb5594/Home-Assistant-Rsync-Local-Addon)**
 
 Keep an extra local copy of your Home Assistant files on an attached USB drive.
 
@@ -169,7 +169,7 @@ One experimental Ingress workspace for UnTuyaOS3, Lightleak flash backups and Tu
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-UnTuyaOS3-App/9120ed9d9afe3102288db30ede395e6a08a03f1f/untuyaos3/icon.png" height="64" alt=""> **[UnTuyaOS3](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-UnTuyaOS3-App/7ba14b69b48fdc10ace5dc59312cfeae9b65da50/untuyaos3/icon.png" height="64" alt=""> **[UnTuyaOS3](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App)**
 
 Flash compatible Tuya devices with open firmware from Home Assistant (UnTuyaOS3), with live console and isolated Wi-Fi
 
