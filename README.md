@@ -145,7 +145,7 @@ Encrypted, self-hosted paste sharing with Home Assistant Ingress
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/4201f0c586dc2446444b0624659f6927f13856e9/renovate/icon.png" height="64" alt=""> **[Renovate](https://github.com/seb5594/Home-Assistant-Renovate-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/b4adc0d813fb74057bd2b63c2f741df8b5ccd1e4/renovate/icon.png" height="64" alt=""> **[Renovate](https://github.com/seb5594/Home-Assistant-Renovate-App)**
 
 Keeps the dependencies of your GitHub, GitLab and Gitea repositories up to date, with a web interface inside Home Assistant.
 
@@ -161,7 +161,7 @@ Keep an extra local copy of your Home Assistant files on an attached USB drive.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Tuya-Breaker-App/a678e4ad16f463172a3eaef3b78446298d02d57c/tuya_breaker/icon.png" height="64" alt=""> **[Tuya Breaker](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Tuya-Breaker-App/0e2b73bb3e09c72206c22c5c9badee5ceb87588e/tuya_breaker/icon.png" height="64" alt=""> **[Tuya Breaker](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App)**
 
 One experimental Ingress workspace for UnTuyaOS3, Lightleak flash backups and Tuya-Cloudcutter, with an isolated Wi-Fi lease
 
