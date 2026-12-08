@@ -145,11 +145,11 @@ Experimental Pocket ID development build with rootless execution, complete upstr
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/7a5f5e7b12014166279b9fa3e97f813bd17d558a/privatebin/icon.png" height="64" alt=""> **[PrivateBin](https://github.com/seb5594/Home-Assistant-PrivateBin-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/939d8cab5095e5128de5a7197695ded6ac7350e2/privatebin/icon.png" height="64" alt=""> **[PrivateBin](https://github.com/seb5594/Home-Assistant-PrivateBin-App)**
 
 Encrypted, self-hosted paste sharing with Home Assistant Ingress
 
-[![version](https://img.shields.io/static/v1?label=version&message=2.1.1-2&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=150&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-PrivateBin-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-PrivateBin-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=2.1.1-3&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=160&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-PrivateBin-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-PrivateBin-App/actions/workflows/ci.yml)
 
 ---
 
@@ -199,7 +199,7 @@ Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant ap
 
 [![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=10&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
 
-**Total image pulls:** 1,021 across 21 apps.
+**Total image pulls:** 1,031 across 21 apps.
 
 Apps are built for the architectures listed and run in the Home Assistant Supervisor. Details,
 options and documentation are in each app's repository.
@@ -358,7 +358,7 @@ YubiKey OTP MFA Authentication
 
 [![version](https://img.shields.io/static/v1?label=version&message=1.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases) · Home Assistant ≥ 2021.11.5 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-yubikey_totp_mfa_auth-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-yubikey_totp_mfa_auth-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases)
 
-**Total downloads:** 8,294 across 19 integrations.
+**Total downloads:** 8,295 across 19 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
