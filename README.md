@@ -208,11 +208,11 @@ options and documentation are in each app's repository.
 
 🧩 Each integration installs on its own through HACS or the Marketplace, no catalog needed.
 
-### <img src="https://raw.githubusercontent.com/seb5594/hass-action_eu_discounter-integration/0825cbd46ce008f734069a71d908f63d2bd1785d/custom_components/action_eu_discounter/brand/icon@2x.png" height="64" alt=""> **[Action.com (European Non-Food-Discounter)](https://github.com/seb5594/hass-action_eu_discounter-integration)**
+### <img src="https://raw.githubusercontent.com/seb5594/hass-action_eu_discounter-integration/557e7a9735d31487d5245cf61994973ad7e6b1af/custom_components/action_eu_discounter/brand/icon@2x.png" height="64" alt=""> **[Action.com (European Non-Food-Discounter)](https://github.com/seb5594/hass-action_eu_discounter-integration)**
 
 Action.com (European Non-Food-Discounter)
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.12.07.14&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases) · Home Assistant ≥ 2023.12.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-action_eu_discounter-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-action_eu_discounter-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.07.15&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases) · Home Assistant ≥ 2023.12.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-action_eu_discounter-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-action_eu_discounter-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases)
 
 ---
 
@@ -358,7 +358,7 @@ YubiKey OTP MFA Authentication
 
 [![version](https://img.shields.io/static/v1?label=version&message=1.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases) · Home Assistant ≥ 2021.11.5 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-yubikey_totp_mfa_auth-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-yubikey_totp_mfa_auth-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases)
 
-**Total downloads:** 8,315 across 19 integrations.
+**Total downloads:** 8,364 across 19 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
