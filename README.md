@@ -97,11 +97,11 @@ Connects MCP clients to your Gitea repositories, issues and pull requests.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/18e1bfbdc63fa278c1348f8edffa51e314a54b0d/gitea_mirror/icon.png" height="64" alt=""> **[Gitea Mirror](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/76f99d1037f13b3101d5550c75a40a35a536ba2c/gitea_mirror/icon.png" height="64" alt=""> **[Gitea Mirror](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App)**
 
 Mirrors your GitHub, GitLab or Gitea repositories to your own Gitea and keeps them up to date, with the original web interface inside Home Assistant.
 
-[![version](https://img.shields.io/static/v1?label=version&message=3.72.0&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=20&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-Mirror-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=3.75.0&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=20&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-Mirror-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/actions/workflows/ci.yml)
 
 ---
 
@@ -121,11 +121,11 @@ Receives mail for your own domains and forwards it to your Gmail, Outlook or WEB
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/251548bbd024225d10edb0fedc7a8c429dce5083/npmplus/icon.png" height="64" alt=""> **[NPMplus](https://github.com/seb5594/Home-Assistant-NPMplus-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/0ab43bb045363523048bd0821148697f201367a6/npmplus/icon.png" height="64" alt=""> **[NPMplus](https://github.com/seb5594/Home-Assistant-NPMplus-App)**
 
 Nginx Proxy Manager fork with free TLS certificates, HTTP/3 and a modern admin UI. Reverse proxy for your smart home.
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.11.21.8&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/releases) · Runs on: aarch64 · amd64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=74&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-NPMplus-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/actions/workflows/ci.yml) [![stars](https://img.shields.io/github/stars/seb5594/Home-Assistant-NPMplus-App?label=stars&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/stargazers)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.10&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/releases) · Runs on: aarch64 · amd64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=78&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-NPMplus-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/actions/workflows/ci.yml) [![stars](https://img.shields.io/github/stars/seb5594/Home-Assistant-NPMplus-App?label=stars&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/stargazers)
 
 ---
 
@@ -199,7 +199,7 @@ Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant ap
 
 [![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=10&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
 
-**Total image pulls:** 1,220 across 21 apps.
+**Total image pulls:** 1,224 across 21 apps.
 
 Apps are built for the architectures listed and run in the Home Assistant Supervisor. Details,
 options and documentation are in each app's repository.
@@ -358,7 +358,7 @@ YubiKey OTP MFA Authentication
 
 [![version](https://img.shields.io/static/v1?label=version&message=1.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases) · Home Assistant ≥ 2021.11.5 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-yubikey_totp_mfa_auth-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-yubikey_totp_mfa_auth-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases)
 
-**Total downloads:** 8,554 across 19 integrations.
+**Total downloads:** 8,555 across 19 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
