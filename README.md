@@ -73,7 +73,7 @@ Read-only Docker API over TCP for Monitor Docker and other dashboards.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Enclosed-App/73cfd3f5010c42f74227b56c25cf2fe908a3c672/enclosed/icon.png" height="64" alt=""> **[Enclosed](https://github.com/seb5594/Home-Assistant-Enclosed-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Enclosed-App/3bf0e9686cc52ddefec1ebf65dd1796c78ce5f8b/enclosed/icon.png" height="64" alt=""> **[Enclosed](https://github.com/seb5594/Home-Assistant-Enclosed-App)**
 
 Experimentelle, clientseitig verschlüsselte Privnotiz-Alternative mit Home-Assistant-Integration.
 
@@ -304,11 +304,11 @@ Medication Monitoring
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/hass-ninebot_e_scooters-integration/65f8dc58701b08e5ce3a049b620f672796003006/custom_components/ninebot_e_scooters/brand/icon@2x.png" height="64" alt=""> **[Ninebot E-Scooters](https://github.com/seb5594/hass-ninebot_e_scooters-integration)**
+### <img src="https://raw.githubusercontent.com/seb5594/hass-ninebot_e_scooters-integration/cdc29e92dc855e14555f08df1711d0b5e9e18113/custom_components/ninebot_e_scooters/brand/icon@2x.png" height="64" alt=""> **[Ninebot E-Scooters](https://github.com/seb5594/hass-ninebot_e_scooters-integration)**
 
 Ninebot E-Scooters
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.12.10&color=1877A5&style=flat)](https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases) · Home Assistant ≥ 2023.2.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-ninebot_e_scooters-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-ninebot_e_scooters-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-ninebot_e_scooters-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-ninebot_e_scooters-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.10.1&color=1877A5&style=flat)](https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases) · Home Assistant ≥ 2023.2.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-ninebot_e_scooters-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-ninebot_e_scooters-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-ninebot_e_scooters-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-ninebot_e_scooters-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases)
 
 ---
 
