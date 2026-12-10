@@ -73,7 +73,7 @@ Read-only Docker API over TCP for Monitor Docker and other dashboards.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Enclosed-App/c1f7faf221699b45b58e94ea2cf3e8fe5ebae6ce/enclosed/icon.png" height="64" alt=""> **[Enclosed](https://github.com/seb5594/Home-Assistant-Enclosed-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Enclosed-App/73cfd3f5010c42f74227b56c25cf2fe908a3c672/enclosed/icon.png" height="64" alt=""> **[Enclosed](https://github.com/seb5594/Home-Assistant-Enclosed-App)**
 
 Experimentelle, clientseitig verschlüsselte Privnotiz-Alternative mit Home-Assistant-Integration.
 
@@ -137,11 +137,11 @@ Turns the PlayStation (VR) Camera into a far-field voice microphone for Assist, 
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/020ebcd1f66a08f4e82e36c0d0da07c3eccbd7ce/pocket-id/icon.png" height="64" alt=""> **[Pocket ID (Experimental v3)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/0d02e6898c7d9add425b7a79b19b5e0de09b61d1/pocket-id/icon.png" height="64" alt=""> **[Pocket ID (Experimental v3)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App)**
 
 Experimental Pocket ID development build with rootless execution, complete upstream environment configuration, and a non-destructive Supervisor backup importer for the legacy v2 add-on.
 
-[![version](https://img.shields.io/static/v1?label=version&message=3.0.0-dev.20261210.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=185&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=3.0.0-dev.20261210.2&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=185&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml)
 
 ---
 
