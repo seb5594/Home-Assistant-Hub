@@ -73,11 +73,11 @@ Read-only Docker API over TCP for Monitor Docker and other dashboards.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Enclosed-App/3bf0e9686cc52ddefec1ebf65dd1796c78ce5f8b/enclosed/icon.png" height="64" alt=""> **[Enclosed](https://github.com/seb5594/Home-Assistant-Enclosed-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Enclosed-App/faaa171fe3c0b32e211275b5941fa267871a2581/enclosed/icon.png" height="64" alt=""> **[Enclosed](https://github.com/seb5594/Home-Assistant-Enclosed-App)**
 
-Experimentelle, clientseitig verschlüsselte Privnotiz-Alternative mit Home-Assistant-Integration.
+Experimental, client-side encrypted private-note alternative with Home Assistant integration.
 
-[![version](https://img.shields.io/static/v1?label=version&message=1.16.1-dev3&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Enclosed-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=12&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Enclosed-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Enclosed-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=1.16.1-dev4&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Enclosed-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=12&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Enclosed-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Enclosed-App/actions/workflows/ci.yml)
 
 ---
 
@@ -137,11 +137,11 @@ Turns the PlayStation (VR) Camera into a far-field voice microphone for Assist, 
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/0d02e6898c7d9add425b7a79b19b5e0de09b61d1/pocket-id/icon.png" height="64" alt=""> **[Pocket ID (Experimental v3)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/199fcb0809427d29a1c839de98f35a3cc84c20c0/pocket-id/icon.png" height="64" alt=""> **[Pocket ID (Experimental v3)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App)**
 
 Experimental Pocket ID development build with rootless execution, complete upstream environment configuration, and a non-destructive Supervisor backup importer for the legacy v2 add-on.
 
-[![version](https://img.shields.io/static/v1?label=version&message=3.0.0-dev.20261210.2&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=185&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=3.0.0-dev.20261210.2&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=210&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml)
 
 ---
 
@@ -199,7 +199,7 @@ Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant ap
 
 [![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=10&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
 
-**Total image pulls:** 1,117 across 21 apps.
+**Total image pulls:** 1,142 across 21 apps.
 
 Apps are built for the architectures listed and run in the Home Assistant Supervisor. Details,
 options and documentation are in each app's repository.
@@ -358,7 +358,7 @@ YubiKey OTP MFA Authentication
 
 [![version](https://img.shields.io/static/v1?label=version&message=1.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases) · Home Assistant ≥ 2021.11.5 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-yubikey_totp_mfa_auth-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-yubikey_totp_mfa_auth-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases)
 
-**Total downloads:** 8,505 across 19 integrations.
+**Total downloads:** 8,525 across 19 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
