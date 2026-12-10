@@ -41,7 +41,7 @@ Starting point for a new Home Assistant app.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/ec2493c2f64a440c8204d150cbf966ae4d9e58ac/assist_ai_router/icon.png" height="64" alt=""> **[Assist AI Router](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/49910727c6847a58bac50824c96057a15fc48862/assist_ai_router/icon.png" height="64" alt=""> **[Assist AI Router](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App)**
 
 Multi-provider AI gateway for Home Assistant Assist, powered by LiteLLM.
 
@@ -153,7 +153,7 @@ Encrypted, self-hosted paste sharing with Home Assistant Ingress
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/8b3fca3946e714549dd3bac4db4f6ce9b2346a8e/renovate/icon.png" height="64" alt=""> **[Renovate](https://github.com/seb5594/Home-Assistant-Renovate-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/da2406b91a8f4ab6222ff12a70d74f1adb680779/renovate/icon.png" height="64" alt=""> **[Renovate](https://github.com/seb5594/Home-Assistant-Renovate-App)**
 
 Keeps the dependencies of your GitHub, GitLab and Gitea repositories up to date, with a web interface inside Home Assistant.
 
