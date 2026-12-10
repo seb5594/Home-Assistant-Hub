@@ -145,11 +145,11 @@ Experimental Pocket ID development build with rootless execution, complete upstr
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/b91a51596bc362a13dcc8c4c8288f5e37f80f466/privatebin/icon.png" height="64" alt=""> **[PrivateBin](https://github.com/seb5594/Home-Assistant-PrivateBin-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/83a1691d18b0de689dfd93ed18c365b118d214cb/privatebin/icon.png" height="64" alt=""> **[PrivateBin](https://github.com/seb5594/Home-Assistant-PrivateBin-App)**
 
 Encrypted, self-hosted paste sharing with Home Assistant Ingress
 
-[![version](https://img.shields.io/static/v1?label=version&message=2.1.1-4&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=160&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-PrivateBin-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-PrivateBin-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=2.1.1-4&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=170&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-PrivateBin-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-PrivateBin-App/actions/workflows/ci.yml)
 
 ---
 
@@ -199,7 +199,7 @@ Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant ap
 
 [![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=10&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
 
-**Total image pulls:** 1,073 across 21 apps.
+**Total image pulls:** 1,083 across 21 apps.
 
 Apps are built for the architectures listed and run in the Home Assistant Supervisor. Details,
 options and documentation are in each app's repository.
