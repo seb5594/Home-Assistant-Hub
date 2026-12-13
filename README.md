@@ -41,7 +41,7 @@ Starting point for a new Home Assistant app.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/75947523479402a651bcfe1335dc712e7f1a8bdb/assist_ai_router/icon.png" height="64" alt=""> **[Assist AI Router](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/2937ad697d73d6e775d6f11c614bacb93f99b198/assist_ai_router/icon.png" height="64" alt=""> **[Assist AI Router](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App)**
 
 Multi-provider AI gateway for Home Assistant Assist, powered by LiteLLM.
 
@@ -89,7 +89,7 @@ Exports your Home Assistant configuration to one or more git repositories (GitHu
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/9f21ca97ada4790390c8ff4ec9aa2253ce2b1e8f/gitea_mcp_server/icon.png" height="64" alt=""> **[Gitea MCP-Server](https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/81e37b2227c918d8128616e0a80f1486d3aec980/gitea_mcp_server/icon.png" height="64" alt=""> **[Gitea MCP-Server](https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App)**
 
 Connects MCP clients to your Gitea repositories, issues and pull requests.
 
@@ -97,15 +97,15 @@ Connects MCP clients to your Gitea repositories, issues and pull requests.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/3028d65ad8108808be8cd79b1b44073a1d3a36bc/gitea_mirror/icon.png" height="64" alt=""> **[Gitea Mirror](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/2651b429a879a17d3dc9e4c38163ec2ed592de79/gitea_mirror/icon.png" height="64" alt=""> **[Gitea Mirror](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App)**
 
 Mirrors your GitHub, GitLab or Gitea repositories to your own Gitea and keeps them up to date, with the original web interface inside Home Assistant.
 
-[![version](https://img.shields.io/static/v1?label=version&message=3.77.0&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=28&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-Mirror-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=3.78.3&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=28&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-Mirror-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/actions/workflows/ci.yml)
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Runner-App/4bf698858ad7f07fcb1cd435bee436d9a7c475f7/gitea_runner/icon.png" height="64" alt=""> **[Gitea Runner](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Runner-App/6aa6b38c3d0b215fd83e675a60d2b1ba6f1d237e/gitea_runner/icon.png" height="64" alt=""> **[Gitea Runner](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App)**
 
 Runs the Actions workflows of your Gitea inside an isolated app, without access to your Home Assistant host.
 
@@ -113,7 +113,7 @@ Runs the Actions workflows of your Gitea inside an isolated app, without access 
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Mail-Forwarder-App/273d6b2b3e3dcecad614f24242d86ce6a6044136/mail_forwarder/icon.png" height="64" alt=""> **[Mail Forwarder](https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Mail-Forwarder-App/4b172bc29b656078add2c538bcdaee684830a5d2/mail_forwarder/icon.png" height="64" alt=""> **[Mail Forwarder](https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App)**
 
 Receives mail for your own domains and forwards it to your Gmail, Outlook or WEB.DE inbox.
 
@@ -129,7 +129,7 @@ Nginx Proxy Manager fork with free TLS certificates, HTTP/3 and a modern admin U
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/b3e6e0e7931c7f1df3a17602f390a716b16a6599/sony_playstation_vr_camera_loader/icon.png" height="64" alt=""> **[Sony PlayStation VR Camera Loader](https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App/f98b92d8750d71230f349d1ba0f26cebaa4059a0/sony_playstation_vr_camera_loader/icon.png" height="64" alt=""> **[Sony PlayStation VR Camera Loader](https://github.com/seb5594/Home-Assistant-Playstation-VR-Camera-Loader-App)**
 
 Turns the PlayStation (VR) Camera into a far-field voice microphone for Assist, with an optional video preview.
 
@@ -153,11 +153,11 @@ Encrypted, self-hosted paste sharing with Home Assistant Ingress
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/e66e69615cc18db618cb9fcfbafb5267dae3a855/renovate/icon.png" height="64" alt=""> **[Renovate](https://github.com/seb5594/Home-Assistant-Renovate-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/111899f55c54ae5098813996420611dd069dd995/renovate/icon.png" height="64" alt=""> **[Renovate](https://github.com/seb5594/Home-Assistant-Renovate-App)**
 
 Keeps the dependencies of your GitHub, GitLab and Gitea repositories up to date, with a web interface inside Home Assistant.
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.12.11&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Renovate-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=205&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Renovate-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Renovate-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.12&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Renovate-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=205&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Renovate-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Renovate-App/actions/workflows/ci.yml)
 
 ---
 
@@ -169,7 +169,7 @@ Keep an extra local copy of your Home Assistant files on an attached USB drive.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Tuya-Breaker-App/4ab3c431c59d8928a1fabd56bd2b97f648ca7d9b/tuya_breaker/icon.png" height="64" alt=""> **[Tuya Breaker](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Tuya-Breaker-App/74a35a886f68fbde825739bafdfc5c163b764362/tuya_breaker/icon.png" height="64" alt=""> **[Tuya Breaker](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App)**
 
 One experimental Ingress workspace for UnTuyaOS3, Lightleak flash backups and Tuya-Cloudcutter, with an isolated Wi-Fi lease
 
@@ -177,7 +177,7 @@ One experimental Ingress workspace for UnTuyaOS3, Lightleak flash backups and Tu
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-UnTuyaOS3-App/1cb8a4b6be42a5eceae9f55642d95cf3a5c2754a/untuyaos3/icon.png" height="64" alt=""> **[UnTuyaOS3](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-UnTuyaOS3-App/ef64f3253e15a5490b21a210b50f74900fd4399a/untuyaos3/icon.png" height="64" alt=""> **[UnTuyaOS3](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App)**
 
 Flash compatible Tuya devices with open firmware from Home Assistant (UnTuyaOS3), with live console and isolated Wi-Fi
 
@@ -193,7 +193,7 @@ Local live video and snapshots from WiFi drone cameras.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-WiFi-Helper-App/a0d3a2d40079aa00d8092adfa581da390b931d15/wifi_helper/icon.png" height="64" alt=""> **[WiFi App Helper](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-WiFi-Helper-App/cbfbdb915949d77840b6cc24d3d8c074f074d20c/wifi_helper/icon.png" height="64" alt=""> **[WiFi App Helper](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App)**
 
 Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant app and restore it afterwards
 
@@ -268,7 +268,7 @@ DeepL Translator
 
 Print receipts, labels, QR codes, and more from Home Assistant automations. Connect any ESC/POS capable network, USB, bluetooth, or serial thermal printer and…
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases) · Home Assistant ≥ 2026.5.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-escpos-thermal-printer-integration&category=integration)<br>[![downloads](https://img.shields.io/github/downloads/seb5594/hass-escpos-thermal-printer-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases) · Home Assistant ≥ 2026.5.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-escpos-thermal-printer-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-escpos-thermal-printer-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-escpos-thermal-printer-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-escpos-thermal-printer-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases)
 
 ---
 
@@ -366,7 +366,7 @@ YubiKey OTP MFA Authentication
 
 [![version](https://img.shields.io/static/v1?label=version&message=1.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases) · Home Assistant ≥ 2021.11.5 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-yubikey_totp_mfa_auth-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-yubikey_totp_mfa_auth-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases)
 
-**Total downloads:** 8,928 across 20 integrations.
+**Total downloads:** 9,016 across 20 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
