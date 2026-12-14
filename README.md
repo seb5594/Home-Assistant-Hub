@@ -320,11 +320,11 @@ Notification Engine Builder is a local Home Assistant integration for routing on
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/hass-perdis_roster-integration/94f97136df8fe51ec68177e4f87643cc8cd5b250/custom_components/perdis_roster/brand/icon@2x.png" height="64" alt=""> **[PERDIS Duty Roster](https://github.com/seb5594/hass-perdis_roster-integration)**
+### <img src="https://raw.githubusercontent.com/seb5594/hass-perdis_roster-integration/cd0fde95f024c6ffc4902f9d41db576455cd6a3a/custom_components/perdis_roster/brand/icon@2x.png" height="64" alt=""> **[PERDIS Duty Roster](https://github.com/seb5594/hass-perdis_roster-integration)**
 
 I wanted my duty roster in Home Assistant: when I have to get up, when the shift starts, how long the rest will be – without opening the portal all the time.…
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.12.14.2&color=1877A5&style=flat)](https://github.com/seb5594/hass-perdis_roster-integration/releases) · Home Assistant ≥ 2023.7.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-perdis_roster-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-perdis_roster-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-perdis_roster-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-perdis_roster-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-perdis_roster-integration/releases)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.14.5&color=1877A5&style=flat)](https://github.com/seb5594/hass-perdis_roster-integration/releases) · Home Assistant ≥ 2023.7.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-perdis_roster-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-perdis_roster-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-perdis_roster-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-perdis_roster-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-perdis_roster-integration/releases)
 
 ---
 
@@ -366,7 +366,7 @@ YubiKey OTP MFA Authentication
 
 [![version](https://img.shields.io/static/v1?label=version&message=1.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases) · Home Assistant ≥ 2021.11.5 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-yubikey_totp_mfa_auth-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-yubikey_totp_mfa_auth-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases)
 
-**Total downloads:** 9,295 across 20 integrations.
+**Total downloads:** 9,385 across 20 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
