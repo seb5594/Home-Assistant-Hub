@@ -89,27 +89,27 @@ Exports your Home Assistant configuration to one or more git repositories (GitHu
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/81e37b2227c918d8128616e0a80f1486d3aec980/gitea_mcp_server/icon.png" height="64" alt=""> **[Gitea MCP-Server](https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/5d14f8d46f7d6f49c7325ea7d67b3ba73c359786/gitea_mcp_server/icon.png" height="64" alt=""> **[Gitea MCP-Server](https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App)**
 
 Connects MCP clients to your Gitea repositories, issues and pull requests.
 
-[![version](https://img.shields.io/static/v1?label=version&message=1.13.0&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=132&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-MCP-Server-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=1.14.0&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=132&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-MCP-Server-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-MCP-Server-App/actions/workflows/ci.yml)
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/1306b12f2ad999863f7a3d54b7497c63e8a27c7d/gitea_mirror/icon.png" height="64" alt=""> **[Gitea Mirror](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Mirror-App/c71d926fa642fe7c78e2bc913ab01bb17f86c116/gitea_mirror/icon.png" height="64" alt=""> **[Gitea Mirror](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App)**
 
 Mirrors your GitHub, GitLab or Gitea repositories to your own Gitea and keeps them up to date, with the original web interface inside Home Assistant.
 
-[![version](https://img.shields.io/static/v1?label=version&message=3.84.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=28&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-Mirror-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=3.85.0&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=28&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-Mirror-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Mirror-App/actions/workflows/ci.yml)
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Runner-App/9f3f5d970b8167b1c6d39a5df4ced5e9d63ef59e/gitea_runner/icon.png" height="64" alt=""> **[Gitea Runner](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Runner-App/dc414e30aec99811f2135cba908011e7b8eeffa8/gitea_runner/icon.png" height="64" alt=""> **[Gitea Runner](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App)**
 
 Runs the Actions workflows of your Gitea inside an isolated app, without access to your Home Assistant host.
 
-[![version](https://img.shields.io/static/v1?label=version&message=6.2.0&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=13&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-Runner-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=6.2.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=13&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-Runner-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/actions/workflows/ci.yml)
 
 ---
 
@@ -153,11 +153,11 @@ Encrypted, self-hosted paste sharing with Home Assistant Ingress
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/4fcb3586c3e58633f72f1f3cab2207bd1212e275/renovate/icon.png" height="64" alt=""> **[Renovate](https://github.com/seb5594/Home-Assistant-Renovate-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/d323af2b9080abcc92b56ac18291aeb6070e44a0/renovate/icon.png" height="64" alt=""> **[Renovate](https://github.com/seb5594/Home-Assistant-Renovate-App)**
 
 Keeps the dependencies of your GitHub, GitLab and Gitea repositories up to date, with a web interface inside Home Assistant.
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.12.16&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Renovate-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=205&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Renovate-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Renovate-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.16.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Renovate-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=205&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Renovate-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Renovate-App/actions/workflows/ci.yml)
 
 ---
 
@@ -208,11 +208,11 @@ options and documentation are in each app's repository.
 
 🧩 Each integration installs on its own through HACS or the Marketplace, no catalog needed.
 
-### <img src="https://raw.githubusercontent.com/seb5594/hass-action_eu_discounter-integration/fd9cef1469fd829a1593e5d80b53cd2783144ab1/custom_components/action_eu_discounter/brand/icon@2x.png" height="64" alt=""> **[Action.com (European Non-Food-Discounter)](https://github.com/seb5594/hass-action_eu_discounter-integration)**
+### <img src="https://raw.githubusercontent.com/seb5594/hass-action_eu_discounter-integration/7718b0d619ab0687a1ecac73ee310dd252547bdf/custom_components/action_eu_discounter/brand/icon@2x.png" height="64" alt=""> **[Action.com (European Non-Food-Discounter)](https://github.com/seb5594/hass-action_eu_discounter-integration)**
 
 Action.com (European Non-Food-Discounter)
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.12.14&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases) · Home Assistant ≥ 2023.12.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-action_eu_discounter-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-action_eu_discounter-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.16.5&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases) · Home Assistant ≥ 2023.12.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-action_eu_discounter-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-action_eu_discounter-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases)
 
 ---
 
@@ -280,11 +280,11 @@ Print receipts, labels, QR codes, and more from Home Assistant automations. Conn
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/hass-escpos-thermal-printing-designer-integration/2a41a1b27f477b2eba07214b52b2121754a23fb7/custom_components/escpos_designer/brand/icon@2x.png" height="64" alt=""> **[ESC/POS Thermal Printer Designer](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration)**
+### <img src="https://raw.githubusercontent.com/seb5594/hass-escpos-thermal-printing-designer-integration/8915035fe1ba497fd3cee47df8cf65889f316d72/custom_components/escpos_designer/brand/icon@2x.png" height="64" alt=""> **[ESC/POS Thermal Printer Designer](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration)**
 
 ESC/POS Thermal Printer Designer
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.11.27.1&color=1877A5&style=flat)](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases) · Home Assistant ≥ 2024.12.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-escpos-thermal-printing-designer-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-escpos-thermal-printing-designer-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-escpos-thermal-printing-designer-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.16&color=1877A5&style=flat)](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases) · Home Assistant ≥ 2024.12.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-escpos-thermal-printing-designer-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-escpos-thermal-printing-designer-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-escpos-thermal-printing-designer-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases)
 
 ---
 
@@ -328,11 +328,11 @@ Notification Engine Builder is a local Home Assistant integration for routing on
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/hass-perdis_roster-integration/cd46e50c4c8a82a6dc312e49f64c43b9b43122a6/custom_components/perdis_roster/brand/icon@2x.png" height="64" alt=""> **[PERDIS Duty Roster](https://github.com/seb5594/hass-perdis_roster-integration)**
+### <img src="https://raw.githubusercontent.com/seb5594/hass-perdis_roster-integration/894ea1c894a41bc5dd778ed022937919fe78e634/custom_components/perdis_roster/brand/icon@2x.png" height="64" alt=""> **[PERDIS Duty Roster](https://github.com/seb5594/hass-perdis_roster-integration)**
 
 I wanted my duty roster in Home Assistant: when I have to get up, when the shift starts, how long the rest will be – without opening the portal all the time.…
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.12.14.6&color=1877A5&style=flat)](https://github.com/seb5594/hass-perdis_roster-integration/releases) · Home Assistant ≥ 2023.7.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-perdis_roster-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-perdis_roster-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-perdis_roster-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-perdis_roster-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-perdis_roster-integration/releases)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.16.1&color=1877A5&style=flat)](https://github.com/seb5594/hass-perdis_roster-integration/releases) · Home Assistant ≥ 2023.7.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-perdis_roster-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-perdis_roster-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-perdis_roster-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-perdis_roster-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-perdis_roster-integration/releases)
 
 ---
 
@@ -374,7 +374,7 @@ YubiKey OTP MFA Authentication
 
 [![version](https://img.shields.io/static/v1?label=version&message=1.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases) · Home Assistant ≥ 2021.11.5 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-yubikey_totp_mfa_auth-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-yubikey_totp_mfa_auth-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases)
 
-**Total downloads:** 10,197 across 21 integrations.
+**Total downloads:** 10,346 across 21 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
