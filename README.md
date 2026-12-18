@@ -208,11 +208,11 @@ options and documentation are in each app's repository.
 
 🧩 Each integration installs on its own through HACS or the Marketplace, no catalog needed.
 
-### <img src="https://raw.githubusercontent.com/seb5594/hass-action_eu_discounter-integration/e99ba8dea4e10b62206ee4e56af84b545699b829/custom_components/action_eu_discounter/brand/icon@2x.png" height="64" alt=""> **[Action.com (European Non-Food-Discounter)](https://github.com/seb5594/hass-action_eu_discounter-integration)**
+### <img src="https://raw.githubusercontent.com/seb5594/hass-action_eu_discounter-integration/b64de65bbcc76c7bb4c7d09b393735f24e9d2891/custom_components/action_eu_discounter/brand/icon@2x.png" height="64" alt=""> **[Action.com (European Non-Food-Discounter)](https://github.com/seb5594/hass-action_eu_discounter-integration)**
 
 Action.com (European Non-Food-Discounter)
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.12.17&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases) · Home Assistant ≥ 2023.12.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-action_eu_discounter-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-action_eu_discounter-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.17.1&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases) · Home Assistant ≥ 2023.12.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-action_eu_discounter-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-action_eu_discounter-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-action_eu_discounter-integration/releases)
 
 ---
 
@@ -224,11 +224,11 @@ Car Tires Season
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/hass-ubpet_cat_litter_hub-integration/63bdae70134f0f9c41dd0e267ea598341f8fb9c5/custom_components/ubpet_cat_litter_hub/brand/icon@2x.png" height="64" alt=""> **[Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration)**
+### <img src="https://raw.githubusercontent.com/seb5594/hass-ubpet_cat_litter_hub-integration/d0893eab2062cf7e3e7712a1b9841c9cd801c726/custom_components/ubpet_cat_litter_hub/brand/icon@2x.png" height="64" alt=""> **[Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration)**
 
 Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.11.20&color=1877A5&style=flat)](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases) · Home Assistant ≥ 2023.6.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-ubpet_cat_litter_hub-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-ubpet_cat_litter_hub-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-ubpet_cat_litter_hub-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.17&color=1877A5&style=flat)](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases) · Home Assistant ≥ 2023.6.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-ubpet_cat_litter_hub-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-ubpet_cat_litter_hub-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-ubpet_cat_litter_hub-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases)
 
 ---
 
@@ -374,7 +374,7 @@ YubiKey OTP MFA Authentication
 
 [![version](https://img.shields.io/static/v1?label=version&message=1.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases) · Home Assistant ≥ 2021.11.5 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-yubikey_totp_mfa_auth-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-yubikey_totp_mfa_auth-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases)
 
-**Total downloads:** 10,835 across 21 integrations.
+**Total downloads:** 10,966 across 21 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
