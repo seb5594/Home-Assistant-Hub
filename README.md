@@ -41,7 +41,7 @@ Starting point for a new Home Assistant app.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/845e2ddfb80c2953f4119f07d145e143169e6008/assist_ai_router/icon.png" height="64" alt=""> **[Assist AI Router](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/fa7b1d15d63a99206c800dd5fc22d471b0344ece/assist_ai_router/icon.png" height="64" alt=""> **[Assist AI Router](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App)**
 
 Multi-provider AI gateway for Home Assistant Assist, powered by LiteLLM.
 
@@ -81,11 +81,11 @@ Experimental, client-side encrypted private-note alternative with Home Assistant
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Git-Exporter-Addon/0cef8ace66cc0672be64f80f1aa315bb060f668d/git-exporter/icon.png" height="64" alt=""> **[Home Assistant Git Exporter](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Git-Exporter-Addon/0d68e57aaba5042a4199a5c897c3f4c62d628115/git-exporter/icon.png" height="64" alt=""> **[Home Assistant Git Exporter](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon)**
 
 Exports your Home Assistant configuration to one or more git repositories (GitHub, GitLab, Gitea and others), for private use or for the public, with a preview and a file browser.
 
-[![version](https://img.shields.io/static/v1?label=version&message=2.0.0-beta.3&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=97&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Git-Exporter-Addon/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/actions/workflows/ci.yml) [![stars](https://img.shields.io/github/stars/seb5594/Home-Assistant-Git-Exporter-Addon?label=stars&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/stargazers)
+[![version](https://img.shields.io/static/v1?label=version&message=2.0.0-beta.3&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=133&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Git-Exporter-Addon/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/actions/workflows/ci.yml) [![stars](https://img.shields.io/github/stars/seb5594/Home-Assistant-Git-Exporter-Addon?label=stars&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/stargazers)
 
 ---
 
@@ -199,7 +199,7 @@ Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant ap
 
 [![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=10&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
 
-**Total image pulls:** 1,408 across 21 apps.
+**Total image pulls:** 1,444 across 21 apps.
 
 Apps are built for the architectures listed and run in the Home Assistant Supervisor. Details,
 options and documentation are in each app's repository.
@@ -296,14 +296,6 @@ Google Translator
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/hass-tasso_lost_pet_watch-integration/0db3e4585627fd03d36a7a8ab403ea2cec7b0ccd/custom_components/lost_pet_watch/brand/icon@2x.png" height="64" alt=""> **[Lost Pet Watch](https://github.com/seb5594/hass-tasso_lost_pet_watch-integration)**
-
-Lost Pet Watch
-
-[![version](https://img.shields.io/static/v1?label=version&message=2026.12.06.3&color=1877A5&style=flat)](https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases) · Home Assistant ≥ 2021.10.0 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-tasso_lost_pet_watch-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-tasso_lost_pet_watch-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-tasso_lost_pet_watch-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases)
-
----
-
 ### <img src="https://raw.githubusercontent.com/seb5594/hass-medication_monitoring-integration/5abbdbff6e0c09d1473ff675a3056d02ee7db2fb/custom_components/medication_monitoring/brand/icon@2x.png" height="64" alt=""> **[Medication Monitoring](https://github.com/seb5594/hass-medication_monitoring-integration)**
 
 Medication Monitoring
@@ -360,6 +352,14 @@ Track your GTA VI progress and turn game activity into Home Assistant automation
 
 ---
 
+### <img src="https://raw.githubusercontent.com/seb5594/hass-tasso_lost_pet_watch-integration/8ae50012ba74e9f6aa726e5f15b60a779d2100ba/custom_components/lost_pet_watch/brand/icon@2x.png" height="64" alt=""> **[TASSO Lost Pet Watch](https://github.com/seb5594/hass-tasso_lost_pet_watch-integration)**
+
+TASSO Lost Pet Watch
+
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.21&color=1877A5&style=flat)](https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases) · Home Assistant ≥ 2021.12.10 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-tasso_lost_pet_watch-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-tasso_lost_pet_watch-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-tasso_lost_pet_watch-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases)
+
+---
+
 ### <img src="https://raw.githubusercontent.com/seb5594/hass-vacuum_mapguard-integration/63c7c72aef57bedb5be4d5203c8a9778cc030f8b/custom_components/vacuum_mapguard/brand/icon@2x.png" height="64" alt=""> **[Vacuum MapGuard](https://github.com/seb5594/hass-vacuum_mapguard-integration)**
 
 Makes `vacuum.start` clean your rooms one by one instead of running the vendor's "full clean", so your saved floor plan stays untouched.
@@ -374,7 +374,7 @@ YubiKey OTP MFA Authentication
 
 [![version](https://img.shields.io/static/v1?label=version&message=1.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases) · Home Assistant ≥ 2021.11.5 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-yubikey_totp_mfa_auth-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-yubikey_totp_mfa_auth-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases)
 
-**Total downloads:** 11,567 across 21 integrations.
+**Total downloads:** 11,610 across 21 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
