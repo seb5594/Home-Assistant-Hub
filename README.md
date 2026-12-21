@@ -41,7 +41,7 @@ Starting point for a new Home Assistant app.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/67db5bf4cbae1cb386c249993b6174441b3c4eb3/assist_ai_router/icon.png" height="64" alt=""> **[Assist AI Router](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/70dc3659b109cb982e2ecab5be8ed021d957f7e8/assist_ai_router/icon.png" height="64" alt=""> **[Assist AI Router](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App)**
 
 Multi-provider AI gateway for Home Assistant Assist, powered by LiteLLM.
 
