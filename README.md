@@ -49,7 +49,7 @@ Multi-provider AI gateway for Home Assistant Assist, powered by LiteLLM.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Caddy-Forge-App/f11e72d50ad887438d8249a2f25e09cafcc931a0/caddy-forge/icon.png" height="64" alt=""> **[Caddy Forge](https://github.com/seb5594/Home-Assistant-Caddy-Forge-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Caddy-Forge-App/73e7f201ab8283e3f50fa5f00d99638405add2ea/caddy-forge/icon.png" height="64" alt=""> **[Caddy Forge](https://github.com/seb5594/Home-Assistant-Caddy-Forge-App)**
 
 Caddy web server that builds itself with the plugins you name.
 
@@ -57,7 +57,7 @@ Caddy web server that builds itself with the plugins you name.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Cryptgeon-App/60bb9c2110f674356b90679fa9463256a90dd9ee/cryptgeon/icon.png" height="64" alt=""> **[Cryptgeon](https://github.com/seb5594/Home-Assistant-Cryptgeon-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Cryptgeon-App/2fa89153221a2706b4c858bc44d040aa10031baa/cryptgeon/icon.png" height="64" alt=""> **[Cryptgeon](https://github.com/seb5594/Home-Assistant-Cryptgeon-App)**
 
 Ephemeral, client-side encrypted notes and file sharing from Home Assistant.
 
@@ -169,11 +169,11 @@ Keep an extra local copy of your Home Assistant files on an attached USB drive.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Tuya-Breaker-App/7d8765f4814c8e938db01110acaac4b0997eb707/tuya_breaker/icon.png" height="64" alt=""> **[Tuya Breaker](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Tuya-Breaker-App/0d26e540df75268373a327c1b09f0d73a455f4ef/tuya_breaker/icon.png" height="64" alt=""> **[Tuya Breaker](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App)**
 
 One experimental Ingress workspace for UnTuyaOS3, Lightleak flash backups and Tuya-Cloudcutter, with an isolated Wi-Fi lease
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=21&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Tuya-Breaker-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=31&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Tuya-Breaker-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/actions/workflows/ci.yml)
 
 ---
 
@@ -199,7 +199,7 @@ Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant ap
 
 [![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=20&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
 
-**Total image pulls:** 1,821 across 21 apps.
+**Total image pulls:** 1,831 across 21 apps.
 
 Apps are built for the architectures listed and run in the Home Assistant Supervisor. Details,
 options and documentation are in each app's repository.
@@ -374,7 +374,7 @@ YubiKey OTP MFA Authentication
 
 [![version](https://img.shields.io/static/v1?label=version&message=1.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases) · Home Assistant ≥ 2021.11.5 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-yubikey_totp_mfa_auth-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-yubikey_totp_mfa_auth-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases)
 
-**Total downloads:** 13,857 across 21 integrations.
+**Total downloads:** 13,858 across 21 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
