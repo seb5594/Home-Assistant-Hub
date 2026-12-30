@@ -65,11 +65,11 @@ Ephemeral, client-side encrypted notes and file sharing from Home Assistant.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/7f4d9245a71f96aa90d28c2ecfd5cb31625384a7/docker-socket-proxy/icon.png" height="64" alt=""> **[Docker Socket Proxy](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/d31cf9ac7e543cfff7e15c36a35d12630164dc95/docker-socket-proxy/icon.png" height="64" alt=""> **[Docker Socket Proxy](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App)**
 
 Read-only Docker API over TCP for Monitor Docker and other dashboards.
 
-[![version](https://img.shields.io/static/v1?label=version&message=1.0.0&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=10&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Docker-Socket-Proxy-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=1.0.0&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=19&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Docker-Socket-Proxy-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/actions/workflows/ci.yml)
 
 ---
 
@@ -193,13 +193,13 @@ Local live video and snapshots from WiFi drone cameras.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-WiFi-Helper-App/cbfbdb915949d77840b6cc24d3d8c074f074d20c/wifi_helper/icon.png" height="64" alt=""> **[WiFi App Helper](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-WiFi-Helper-App/d00bfeaee7d8ee80abd5ea1dacbbfdcdca773b9e/wifi_helper/icon.png" height="64" alt=""> **[WiFi App Helper](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App)**
 
 Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant app and restore it afterwards
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=10&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=20&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
 
-**Total image pulls:** 1,802 across 21 apps.
+**Total image pulls:** 1,821 across 21 apps.
 
 Apps are built for the architectures listed and run in the Home Assistant Supervisor. Details,
 options and documentation are in each app's repository.
@@ -374,7 +374,7 @@ YubiKey OTP MFA Authentication
 
 [![version](https://img.shields.io/static/v1?label=version&message=1.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases) · Home Assistant ≥ 2021.11.5 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-yubikey_totp_mfa_auth-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-yubikey_totp_mfa_auth-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases)
 
-**Total downloads:** 13,836 across 21 integrations.
+**Total downloads:** 13,857 across 21 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
