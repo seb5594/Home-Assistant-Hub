@@ -137,11 +137,11 @@ Turns the PlayStation (VR) Camera into a far-field voice microphone for Assist, 
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/6d2eceeb75a9afffc68dfeff6e9d47e284b06e22/pocket-id/icon.png" height="64" alt=""> **[Pocket ID (v3.5.0)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/0ff064ce65a3ef3a0dcd09c07f6ddeb64931976f/pocket-id/icon.png" height="64" alt=""> **[Pocket ID (v3.6.0)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App)**
 
 Home Assistant app for Pocket ID v3.1.0 with rootless execution, complete upstream environment configuration, and a non-destructive Supervisor backup importer for the legacy v2 add-on.
 
-[![version](https://img.shields.io/static/v1?label=version&message=3.5.0-20261228&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=519&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=3.6.0-20261231&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=519&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml)
 
 ---
 
@@ -312,11 +312,11 @@ Ninebot E-Scooters
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/hass-notification_engine_builder-integration/2d59ab37fd634f7253ae54d87d9c4f88a4e82bf6/custom_components/notification_engine_builder/brand/icon@2x.png" height="64" alt=""> **[Notification Engine Builder](https://github.com/seb5594/hass-notification_engine_builder-integration)**
+### <img src="https://raw.githubusercontent.com/seb5594/hass-notification_engine_builder-integration/429ac31229090e82e996c034da19fb2f90c82c28/custom_components/notification_engine_builder/brand/icon@2x.png" height="64" alt=""> **[Notification Engine Builder](https://github.com/seb5594/hass-notification_engine_builder-integration)**
 
-Notification Engine Builder is a local Home Assistant integration for routing one short notification action to the right people and services. It combines a…
+Notification Engine Builder
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.12.12.1&color=1877A5&style=flat)](https://github.com/seb5594/hass-notification_engine_builder-integration/releases) · Home Assistant ≥ 2025.1.4 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-notification_engine_builder-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-notification_engine_builder-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-notification_engine_builder-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-notification_engine_builder-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-notification_engine_builder-integration/releases)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.31&color=1877A5&style=flat)](https://github.com/seb5594/hass-notification_engine_builder-integration/releases) · Home Assistant ≥ 2025.1.4 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-notification_engine_builder-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-notification_engine_builder-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-notification_engine_builder-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-notification_engine_builder-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-notification_engine_builder-integration/releases)
 
 ---
 
@@ -374,7 +374,7 @@ YubiKey OTP MFA Authentication
 
 [![version](https://img.shields.io/static/v1?label=version&message=1.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases) · Home Assistant ≥ 2021.11.5 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-yubikey_totp_mfa_auth-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-yubikey_totp_mfa_auth-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases)
 
-**Total downloads:** 13,913 across 21 integrations.
+**Total downloads:** 13,958 across 21 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
