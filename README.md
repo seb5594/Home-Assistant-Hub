@@ -57,11 +57,11 @@ Caddy web server that builds itself with the plugins you name.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Cryptgeon-App/71ad735565e1ba1672601489a2df46b96c599a05/cryptgeon/icon.png" height="64" alt=""> **[Cryptgeon](https://github.com/seb5594/Home-Assistant-Cryptgeon-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Cryptgeon-App/5af5c67ec7e719ce8921900c9aad6f4af344bc3f/cryptgeon/icon.png" height="64" alt=""> **[Cryptgeon](https://github.com/seb5594/Home-Assistant-Cryptgeon-App)**
 
 Ephemeral, client-side encrypted notes and file sharing from Home Assistant.
 
-[![version](https://img.shields.io/static/v1?label=version&message=3.0.0-rc.4.2026.12.08.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Cryptgeon-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=28&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Cryptgeon-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Cryptgeon-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=3.0.0-rc.4.2027.01.01&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Cryptgeon-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=28&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Cryptgeon-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Cryptgeon-App/actions/workflows/ci.yml)
 
 ---
 
@@ -73,11 +73,11 @@ Read-only Docker API over TCP for Monitor Docker and other dashboards.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Enclosed-App/4984299c0d91857776c4ad79186678ac44e3c6f1/enclosed/icon.png" height="64" alt=""> **[Enclosed](https://github.com/seb5594/Home-Assistant-Enclosed-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Enclosed-App/489aaed01ef7eafd59a8ffcbba91422367a5edc0/enclosed/icon.png" height="64" alt=""> **[Enclosed](https://github.com/seb5594/Home-Assistant-Enclosed-App)**
 
 Experimental, client-side encrypted private-note alternative with Home Assistant integration.
 
-[![version](https://img.shields.io/static/v1?label=version&message=1.16.1-dev5&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Enclosed-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=24&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Enclosed-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Enclosed-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=1.16.1-dev5&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Enclosed-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=28&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Enclosed-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Enclosed-App/actions/workflows/ci.yml)
 
 ---
 
@@ -121,11 +121,11 @@ Receives mail for your own domains and forwards it to your Gmail, Outlook or WEB
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/bf14f2dcde9e94d3da4526a2a2afa45847a3ae20/npmplus/icon.png" height="64" alt=""> **[NPMplus](https://github.com/seb5594/Home-Assistant-NPMplus-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/e73c7abf15b5c8febbf48ea6c3d642943895822e/npmplus/icon.png" height="64" alt=""> **[NPMplus](https://github.com/seb5594/Home-Assistant-NPMplus-App)**
 
 Nginx Proxy Manager fork with free TLS certificates, HTTP/3 and a modern admin UI. Reverse proxy for your smart home.
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.12.19&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/releases) · Runs on: aarch64 · amd64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=92&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-NPMplus-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/actions/workflows/ci.yml) [![stars](https://img.shields.io/github/stars/seb5594/Home-Assistant-NPMplus-App?label=stars&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/stargazers)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.19.2&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/releases) · Runs on: aarch64 · amd64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=92&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-NPMplus-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/actions/workflows/ci.yml) [![stars](https://img.shields.io/github/stars/seb5594/Home-Assistant-NPMplus-App?label=stars&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/stargazers)
 
 ---
 
@@ -137,11 +137,11 @@ Turns the PlayStation (VR) Camera into a far-field voice microphone for Assist, 
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/0ff064ce65a3ef3a0dcd09c07f6ddeb64931976f/pocket-id/icon.png" height="64" alt=""> **[Pocket ID (v3.6.0)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Pocket-ID-App/18eba79a42327aed8c0a5a78bbbc93de2dbe84e7/pocket-id/icon.png" height="64" alt=""> **[Pocket ID (v3.6.0)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App)**
 
 Home Assistant app for Pocket ID v3.1.0 with rootless execution, complete upstream environment configuration, and a non-destructive Supervisor backup importer for the legacy v2 add-on.
 
-[![version](https://img.shields.io/static/v1?label=version&message=3.6.0-20261231&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=519&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=3.6.0-20261231&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=537&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Pocket-ID-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Pocket-ID-App/actions/workflows/ci.yml)
 
 ---
 
@@ -169,11 +169,11 @@ Keep an extra local copy of your Home Assistant files on an attached USB drive.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Tuya-Breaker-App/0d26e540df75268373a327c1b09f0d73a455f4ef/tuya_breaker/icon.png" height="64" alt=""> **[Tuya Breaker](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Tuya-Breaker-App/6aa6729649aefb5934d337548ad1bc36c9b81bd5/tuya_breaker/icon.png" height="64" alt=""> **[Tuya Breaker](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App)**
 
 One experimental Ingress workspace for UnTuyaOS3, Lightleak flash backups and Tuya-Cloudcutter, with an isolated Wi-Fi lease
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=31&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Tuya-Breaker-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=2027.1.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=31&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Tuya-Breaker-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Tuya-Breaker-App/actions/workflows/ci.yml)
 
 ---
 
@@ -199,7 +199,7 @@ Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant ap
 
 [![version](https://img.shields.io/static/v1?label=version&message=2027.1.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=30&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
 
-**Total image pulls:** 1,985 across 21 apps.
+**Total image pulls:** 2,007 across 21 apps.
 
 Apps are built for the architectures listed and run in the Home Assistant Supervisor. Details,
 options and documentation are in each app's repository.
@@ -374,7 +374,7 @@ YubiKey OTP MFA Authentication
 
 [![version](https://img.shields.io/static/v1?label=version&message=1.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases) · Home Assistant ≥ 2021.11.5 · [Install in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-yubikey_totp_mfa_auth-integration&category=integration)<br>[![checks](https://img.shields.io/github/actions/workflow/status/seb5594/hass-yubikey_totp_mfa_auth-integration/ci.yml?branch=main&label=checks&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/actions/workflows/ci.yml) [![downloads](https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/total?label=downloads&color=1877A5&style=flat)](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases)
 
-**Total downloads:** 14,033 across 21 integrations.
+**Total downloads:** 14,054 across 21 integrations.
 
 Integrations install through HACS and are configured under **Settings → Devices & services**.
 Only public projects are listed.
