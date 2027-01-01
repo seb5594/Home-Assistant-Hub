@@ -121,11 +121,11 @@ Receives mail for your own domains and forwards it to your Gmail, Outlook or WEB
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/e73c7abf15b5c8febbf48ea6c3d642943895822e/npmplus/icon.png" height="64" alt=""> **[NPMplus](https://github.com/seb5594/Home-Assistant-NPMplus-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-NPMplus-App/ae0b5e49748127ba7e6975f8a630e567edc76518/npmplus/icon.png" height="64" alt=""> **[NPMplus](https://github.com/seb5594/Home-Assistant-NPMplus-App)**
 
 Nginx Proxy Manager fork with free TLS certificates, HTTP/3 and a modern admin UI. Reverse proxy for your smart home.
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.12.19.2&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/releases) · Runs on: aarch64 · amd64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=92&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-NPMplus-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/actions/workflows/ci.yml) [![stars](https://img.shields.io/github/stars/seb5594/Home-Assistant-NPMplus-App?label=stars&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/stargazers)
+[![version](https://img.shields.io/static/v1?label=version&message=2026.12.19.2&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/releases) · Runs on: aarch64 · amd64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=96&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-NPMplus-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/actions/workflows/ci.yml) [![stars](https://img.shields.io/github/stars/seb5594/Home-Assistant-NPMplus-App?label=stars&style=flat)](https://github.com/seb5594/Home-Assistant-NPMplus-App/stargazers)
 
 ---
 
@@ -199,7 +199,7 @@ Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant ap
 
 [![version](https://img.shields.io/static/v1?label=version&message=2027.1.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=30&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
 
-**Total image pulls:** 2,017 across 21 apps.
+**Total image pulls:** 2,021 across 21 apps.
 
 Apps are built for the architectures listed and run in the Home Assistant Supervisor. Details,
 options and documentation are in each app's repository.
