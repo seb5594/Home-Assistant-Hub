@@ -65,11 +65,11 @@ Ephemeral, client-side encrypted notes and file sharing from Home Assistant.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/4d00ae40dcb10a311992b788eea062491b66fa28/docker-socket-proxy/icon.png" height="64" alt=""> **[Docker Socket Proxy](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/0b2d01814b585c095efdf31504473ee2dd037a20/docker-socket-proxy/icon.png" height="64" alt=""> **[Docker Socket Proxy](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App)**
 
 Read-only Docker API over TCP for Monitor Docker and other dashboards.
 
-[![version](https://img.shields.io/static/v1?label=version&message=1.0.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=19&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Docker-Socket-Proxy-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=1.0.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=29&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Docker-Socket-Proxy-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Docker-Socket-Proxy-App/actions/workflows/ci.yml)
 
 ---
 
@@ -81,11 +81,11 @@ Experimental, client-side encrypted private-note alternative with Home Assistant
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Git-Exporter-Addon/7b84c8252e19dd67f6a3bc8c0d16656ec5053bdd/git-exporter/icon.png" height="64" alt=""> **[Home Assistant Git Exporter](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Git-Exporter-Addon/b55e13d2277dca4d4b80c1b37a5389feee7dfd04/git-exporter/icon.png" height="64" alt=""> **[Home Assistant Git Exporter](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon)**
 
 Exports your Home Assistant configuration to one or more git repositories (GitHub, GitLab, Gitea and others), for private use or for the public, with a preview and a file browser.
 
-[![version](https://img.shields.io/static/v1?label=version&message=2.0.0-beta.4&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=148&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Git-Exporter-Addon/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/actions/workflows/ci.yml) [![stars](https://img.shields.io/github/stars/seb5594/Home-Assistant-Git-Exporter-Addon?label=stars&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/stargazers)
+[![version](https://img.shields.io/static/v1?label=version&message=2.0.0-beta.4&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=158&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Git-Exporter-Addon/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/actions/workflows/ci.yml) [![stars](https://img.shields.io/github/stars/seb5594/Home-Assistant-Git-Exporter-Addon?label=stars&style=flat)](https://github.com/seb5594/Home-Assistant-Git-Exporter-Addon/stargazers)
 
 ---
 
@@ -145,11 +145,11 @@ Home Assistant app for Pocket ID v3.1.0 with rootless execution, complete upstre
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/79ca8a9c025ee44e043a3f5a54d600ffa15a557a/privatebin/icon.png" height="64" alt=""> **[PrivateBin](https://github.com/seb5594/Home-Assistant-PrivateBin-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-PrivateBin-App/24ce7e956a06734f052df837ee14ef2faf110ec2/privatebin/icon.png" height="64" alt=""> **[PrivateBin](https://github.com/seb5594/Home-Assistant-PrivateBin-App)**
 
 Encrypted, self-hosted paste sharing with Home Assistant Ingress
 
-[![version](https://img.shields.io/static/v1?label=version&message=2.1.1-5&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=190&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-PrivateBin-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-PrivateBin-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=2.1.1-5&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-PrivateBin-App/releases) · Runs on: amd64 · aarch64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=200&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-PrivateBin-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-PrivateBin-App/actions/workflows/ci.yml)
 
 ---
 
@@ -177,11 +177,11 @@ One experimental Ingress workspace for UnTuyaOS3, Lightleak flash backups and Tu
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-UnTuyaOS3-App/4bd68ba44f4a395c06f8315deb492f26c11f7d7b/untuyaos3/icon.png" height="64" alt=""> **[UnTuyaOS3](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-UnTuyaOS3-App/210fe4805cb4c3ade8004379b233421dd071346e/untuyaos3/icon.png" height="64" alt=""> **[UnTuyaOS3](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App)**
 
 Flash compatible Tuya devices with open firmware from Home Assistant (UnTuyaOS3), with live console and isolated Wi-Fi
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=24&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-UnTuyaOS3-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/actions/workflows/ci.yml) [![stars](https://img.shields.io/github/stars/seb5594/Home-Assistant-UnTuyaOS3-App?label=stars&style=flat)](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/stargazers)
+[![version](https://img.shields.io/static/v1?label=version&message=2027.1.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=24&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-UnTuyaOS3-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/actions/workflows/ci.yml) [![stars](https://img.shields.io/github/stars/seb5594/Home-Assistant-UnTuyaOS3-App?label=stars&style=flat)](https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App/stargazers)
 
 ---
 
@@ -193,13 +193,13 @@ Local live video and snapshots from WiFi drone cameras.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-WiFi-Helper-App/acc808b80b2fc5292c540d7aa1b5493ba6f0e63e/wifi_helper/icon.png" height="64" alt=""> **[WiFi App Helper](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-WiFi-Helper-App/6d2ea86a6348cb12b98ed1396c8dfec5568f30fe/wifi_helper/icon.png" height="64" alt=""> **[WiFi App Helper](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App)**
 
 Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant app and restore it afterwards
 
-[![version](https://img.shields.io/static/v1?label=version&message=2027.1.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=20&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=2027.1.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=30&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
 
-**Total image pulls:** 1,935 across 21 apps.
+**Total image pulls:** 1,975 across 21 apps.
 
 Apps are built for the architectures listed and run in the Home Assistant Supervisor. Details,
 options and documentation are in each app's repository.
