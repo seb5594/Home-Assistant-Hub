@@ -105,11 +105,11 @@ Mirrors your GitHub, GitLab or Gitea repositories to your own Gitea and keeps th
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Runner-App/4840565c765f59a4b3eddf4f6757afd7218f77a4/gitea_runner/icon.png" height="64" alt=""> **[Gitea Runner](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Gitea-Runner-App/2b824ddec865ddb1b0a1c1d668f70509e7354804/gitea_runner/icon.png" height="64" alt=""> **[Gitea Runner](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App)**
 
 Runs the Actions workflows of your Gitea inside an isolated app, without access to your Home Assistant host.
 
-[![version](https://img.shields.io/static/v1?label=version&message=6.2.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=23&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-Runner-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=6.2.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=26&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Gitea-Runner-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Gitea-Runner-App/actions/workflows/ci.yml)
 
 ---
 
@@ -185,21 +185,21 @@ Flash compatible Tuya devices with open firmware from Home Assistant (UnTuyaOS3)
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-WiFi-Drone-App/0bcde900998494d001def876198303f0c8940814/wifi_drone/icon.png" height="64" alt=""> **[WiFi Drone Connect](https://github.com/seb5594/Home-Assistant-WiFi-Drone-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-WiFi-Drone-App/5eb8051965857cb1bfe92fbee22778f2e2f6f341/wifi_drone/icon.png" height="64" alt=""> **[WiFi Drone Connect](https://github.com/seb5594/Home-Assistant-WiFi-Drone-App)**
 
 Local live video and snapshots from WiFi drone cameras.
 
-[![version](https://img.shields.io/static/v1?label=version&message=2027.1.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Drone-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=28&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Drone-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Drone-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=2027.1.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Drone-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=69&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Drone-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Drone-App/actions/workflows/ci.yml)
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-WiFi-Helper-App/d00bfeaee7d8ee80abd5ea1dacbbfdcdca773b9e/wifi_helper/icon.png" height="64" alt=""> **[WiFi App Helper](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-WiFi-Helper-App/acc808b80b2fc5292c540d7aa1b5493ba6f0e63e/wifi_helper/icon.png" height="64" alt=""> **[WiFi App Helper](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App)**
 
 Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant app and restore it afterwards
 
-[![version](https://img.shields.io/static/v1?label=version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=20&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=2027.1.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=20&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
 
-**Total image pulls:** 1,891 across 21 apps.
+**Total image pulls:** 1,935 across 21 apps.
 
 Apps are built for the architectures listed and run in the Home Assistant Supervisor. Details,
 options and documentation are in each app's repository.
