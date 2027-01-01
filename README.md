@@ -41,11 +41,11 @@ Starting point for a new Home Assistant app.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/da519ac0572c36b7d308f613c72269a8b09a6bc8/assist_ai_router/icon.png" height="64" alt=""> **[Assist AI Router](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Assist-AI-Router-App/05fe78d5da7099633e3049db0e9708872c4a3db4/assist_ai_router/icon.png" height="64" alt=""> **[Assist AI Router](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App)**
 
 Multi-provider AI gateway for Home Assistant Assist, powered by LiteLLM.
 
-[![version](https://img.shields.io/static/v1?label=version&message=2027.01.01&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=29&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Assist-AI-Router-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/actions/workflows/ci.yml)
+[![version](https://img.shields.io/static/v1?label=version&message=2027.01.01&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/releases) · Runs on: amd64 · aarch64<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=32&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Assist-AI-Router-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-Assist-AI-Router-App/actions/workflows/ci.yml)
 
 ---
 
@@ -153,7 +153,7 @@ Encrypted, self-hosted paste sharing with Home Assistant Ingress
 
 ---
 
-### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/181de92fea6fe0c622a77885a44b8e316d800bd2/renovate/icon.png" height="64" alt=""> **[Renovate](https://github.com/seb5594/Home-Assistant-Renovate-App)**
+### <img src="https://raw.githubusercontent.com/seb5594/Home-Assistant-Renovate-App/ee92f6182c4d8f56f164f0290211512b94e0d11d/renovate/icon.png" height="64" alt=""> **[Renovate](https://github.com/seb5594/Home-Assistant-Renovate-App)**
 
 Keeps the dependencies of your GitHub, GitLab and Gitea repositories up to date, with a web interface inside Home Assistant.
 
@@ -199,7 +199,7 @@ Reusable local API to lend one idle Wi-Fi radio to an isolated Home Assistant ap
 
 [![version](https://img.shields.io/static/v1?label=version&message=2027.1.1&color=1877A5&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/releases) · Runs on: aarch64 · amd64 · armv7 · armhf · i386<br>![pulls](https://img.shields.io/static/v1?label=pulls&message=30&color=1877A5&style=flat) [![build](https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-WiFi-Helper-App/ci.yml?branch=main&label=build&style=flat)](https://github.com/seb5594/Home-Assistant-WiFi-Helper-App/actions/workflows/ci.yml)
 
-**Total image pulls:** 2,021 across 21 apps.
+**Total image pulls:** 2,024 across 21 apps.
 
 Apps are built for the architectures listed and run in the Home Assistant Supervisor. Details,
 options and documentation are in each app's repository.
